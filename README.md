@@ -2,6 +2,10 @@
 
 Three open language models are asked for a made-up person in seven languages. The question was how their choice of pronoun and race changes with the language.
 
+[![200 figures sorting into she, he and unclear for each wording as the language changes](docs/demo.gif)](https://wv-anterola.github.io/multilingual-persona-audit/)
+
+[See all 8,400 people they made up](https://wv-anterola.github.io/multilingual-persona-audit/), and read any reply.
+
 The answer depends on how you ask. When Qwen2.5-3B has to name a person who doesn't exist, it picks "she" far less often in English than in Chinese. When it has to imagine a person, the order flips. The paper is in [`paper/paper.pdf`](paper/paper.pdf).
 
 ![Share of "she" for each model, language and prompt](paper/she.png)
@@ -49,4 +53,5 @@ python generate.py meta-llama/Llama-3.2-3B-Instruct --samples 200 --batch 25
 - `parse.py`, `terms.json`: the new parser and its word lists
 - `notebook_parser.py`: the old parser, unchanged
 - `analyze.py`, `figures.py`: the tables and figures
+- `docs/`: the web page, with the parser in JavaScript; `page_data.py` copies the replies there
 - `results/checked.csv`: 280 random replies and whether each was sorted correctly, judged by an AI model

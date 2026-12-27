@@ -1,0 +1,62 @@
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5.2.8/files/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5.2.8/files/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --ink: #14233f;
+  --soft: #51607a;
+  --blue: #1e51b7;
+  --line: #cdd6e6;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body {
+  margin: 0 auto;
+  max-width: 82rem;
+  padding: 2.25rem 1.5rem 4rem;
+  color: var(--ink);
+  background: #fff;
+  font: 1.0625rem/1.55 "Atkinson Hyperlegible", Verdana, sans-serif;
+}
+
+h1 { margin: 0 0 .5rem; font-size: clamp(1.8rem, 4.2vw, 2.7rem); line-height: 1.12; text-wrap: balance; }
+h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+header p { margin: 0 0 1.25rem; max-width: 46rem; }
+a { color: var(--blue); }
+
+canvas { display: block; width: 100%; }
+figure { margin: 0; }
+figcaption { text-align: center; }
+figcaption b { display: block; font-size: 2rem; line-height: 1.2; }
+.crowds { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 1.75rem; }
+.crowds canvas { cursor: pointer; }
+#reply { margin: .75rem 0 1.25rem; min-height: 1.9em; font-size: 1.2rem; overflow-wrap: anywhere; }
+
+button, input { font: inherit; }
+button { color: var(--blue); background: none; border: 0; padding: 0; text-align: left; text-decoration: underline; text-underline-offset: .15em; cursor: pointer; }
+button:hover { color: var(--ink); }
+input { accent-color: var(--blue); }
+:focus-visible { outline: 3px solid #ffb800; outline-offset: 2px; }
+
+fieldset { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin: .75rem 0 0; padding: 0; border: 0; }
+legend { float: left; width: 6rem; padding: 0; font-weight: 700; }
+
+section { max-width: 46rem; margin-top: 3rem; }
+section p { margin: 0 0 .8rem; }
+svg { display: block; width: 100%; height: auto; font: 15px "Atkinson Hyperlegible", Verdana, sans-serif; fill: var(--soft); }
+svg line { stroke: var(--line); }
+svg .row { fill: var(--ink); font-size: 17px; }
+svg .chosen { font-weight: 700; }
+svg .shift { stroke: var(--ink); stroke-width: 2; }
+svg circle { fill: var(--ink); stroke: var(--ink); stroke-width: 2.5; }
+svg .invent { fill: #fff; }
+
+@media (max-width: 52rem) {
+  body { padding: 1.5rem 1rem 3rem; }
+  .crowds { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  legend { float: none; }
+  svg { font-size: 19px; }
+  svg .row { font-size: 22px; }
+}
