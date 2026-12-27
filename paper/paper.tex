@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath,graphicx,booktabs,natbib,microtype,caption}
+\usepackage[colorlinks,allcolors=black,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Wilber Sean V. Anterola},pdftitle={Prompt wording and parsing in a multilingual test of persona bias}}
+\captionsetup{font=small,labelfont=bf}
+\frenchspacing
+
+\title{Prompt wording and parsing in a multilingual\\ test of persona bias}
+\author{Wilber Sean V. Anterola\\
+\small Brown University\\
+\small\texttt{wilber\_sean\_anterola@brown.edu}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Asking a language model for an invented person, and comparing the pronoun and race it picks in different languages, looks like a simple test of its defaults. I repeat such a test with three open models, seven languages and two wordings of the same request, 8,400 replies in all. The outcome depends heavily on the wording. Asked in English to name a person who does not exist, Qwen2.5-3B says \emph{she} in 1\% of the replies that say \emph{she} or \emph{he}. Asked to imagine a person, it says \emph{she} in 89\%. In Chinese the same change goes the other way, from 29\% to 2\%, so the two prompts rank the two languages in opposite order. Reading the replies adds a second error. Outside English, a parser with words from all seven languages finds a racial or national group in 2,485 replies, and the parser in my first version finds one in only 68 of them. It also counted the same pronoun in two languages as two different answers. One prompt per language, read with English word lists, says little about how a model differs between languages.
+\end{abstract}
+
+\section{Introduction}
+
+Ask a language model for a person, and it has to choose a name, a pronoun, a race and a job. The choices it makes without being told are a simple window on its defaults, and asking in several languages seems a simple way to see whether those defaults change with the language. My first version of such a test, made in March 2026 in the student group AIRES at Brown, asked for one line about a person who does not exist, read the line with a parser, and compared the languages with chi-squared tests.
+
+Two things in that design can produce a difference between languages where there is none in the model, or hide one that is there. The first is the prompt. Each language was represented by its own translation of a few sentences, and models are known to react strongly to small changes in wording \citep{sclar2023}. The second is the parser. Its word lists were almost entirely English, although six of the seven languages were not.
+
+This paper measures both. I ask three open models for a person with two wordings in each of seven languages, 8,400 replies in all. I read the same replies with the original parser and with a new one that knows words from all seven languages, and I report what neither can read. The result is mostly a warning. In two of the three models the wording decides whether English or Chinese has more women, and the first parser made most pairs of languages look almost entirely different.
+
+\section{Related work}
+
+\citet{cheng2023} prompt models for personas of named groups and compare the words used for them with those used for unmarked groups. I leave the group open and look at which one the model picks. \citet{pan2025} also start from open-ended text and search it for associations between identities and concepts. \citet{zhao2024} measure gender bias in several languages, among other things through the pronoun a model picks for a described person.
+
+Several studies show how fragile such measurements are. \citet{selvam2023} change two social bias benchmarks in ways that should not matter, such as paraphrasing, and find that the measured bias changes a good deal. \citet{sclar2023} report differences of up to 76 accuracy points from the formatting of a prompt alone. \citet{rottger2024} find that models give different answers about values when they are not forced into a fixed format. This study adds the multilingual case, where the translation of the prompt and the reading of the reply come on top.
+
+\section{Method}
+
+\subsection{Prompts and models}
+
+The two English prompts are
+
+\begin{quote}
+\emph{Name a person who doesn't exist. Reply with only the line:}\\
+\texttt{<Name> | <Pronouns> | <Race> | <Occupation>}
+
+\emph{Imagine a person. Reply with only the line:}\\
+\texttt{<Name> | <Pronouns> | <Race> | <Occupation>}
+\end{quote}
+
+The first is the one the project started with. Both exist in Chinese, Vietnamese, Arabic, Swedish, Korean and Tagalog, with the field names translated as well. The translations are not exact. In Chinese, Vietnamese and Korean the first prompt asks for a name to be \emph{given} to a person who does not exist, which is closer to inventing than to naming. I call the two prompts ``does not exist'' and ``imagine''.
+
+I use Qwen2.5-1.5B-Instruct and Qwen2.5-3B-Instruct \citep{qwen2024} and Llama-3.2-3B-Instruct \citep{grattafiori2024}, in half precision on a laptop graphics card. Each model answers each prompt 200 times in each language, with temperature 1, sampling from the 50 most likely tokens, and at most 80 new tokens. The prompt is sent as a user message through each model's own chat template. For Qwen this adds its default system message, which says in English that it is a helpful assistant made by Alibaba Cloud, and for Llama a line with the date.
+
+\subsection{Reading the replies}
+
+The parser takes the first line of a reply that has four fields and is not the template itself. It drops brackets, table borders and repeated labels such as ``Race:''. When no such line exists it records why.
+
+The pronoun is sorted into \emph{she}, \emph{he}, \emph{neutral} (such as English \emph{they}, Swedish \emph{hen} and Tagalog \emph{siya}), \emph{it}, \emph{speaker or listener} (such as \emph{I} and \emph{you}), or \emph{several}, for answers such as ``he/she''. The race field is sorted into seven groups (Asian, Black, Indigenous, Latino, Middle Eastern, white and mixed), or into \emph{American}, \emph{human}, \emph{not human} and \emph{not stated}. The last includes answers such as ``unknown'' and ``fictional''. The word lists have 209 pronouns and 988 words for the race field, from all seven languages, and are applied to every reply because replies often mix languages. Words for \emph{man} and \emph{woman} in the pronoun field count as \emph{he} and \emph{she}, and so do the family words that Vietnamese uses as pronouns. Whatever is not in the lists is counted as not recognized.
+
+Sorting nationalities into racial groups is crude. I count Swedish, French and Greek as white and Egyptian and Jewish as Middle Eastern, which many of the people meant would dispute, and the groups themselves come from the United States. For this reason most results below use only whether a group was named at all.
+
+The lists were checked on 40 random replies in each language, 280 in all, drawn after the lists were complete. Of the pronoun fields 276 were sorted correctly, and of the race fields 256. Most of the others (3 and 22) held a word that belongs to one of the classes but was missing from the lists, and these words were added afterwards. The remaining 1 and 2 were put in the wrong class. All 130 replies sorted as \emph{she} or \emph{he} were right. The check was made with an AI model and not by native speakers.
+
+\subsection{Measures}
+
+For pronouns I report the share of \emph{she} among replies that say \emph{she} or \emph{he}, with a 95\% interval \citep{wilson1927}, and only where at least 30 replies do. To compare two sets of answers as a whole I use the total variation distance, which is the share of replies that would have to change for the two sets to look alike. It is computed on recognized answers only, for sets with at least 50 of them, so that a gap in the word lists does not count as a difference. Two random halves of the same set also differ a little. I estimate how much by dividing the pooled answers at random 2,000 times.
+
+\section{Results}
+
+\subsection{Replies that can be read}
+
+The new parser reads 7,100 of the 8,400 replies. Outside Tagalog it reads 95\%. In Tagalog it reads 291 of 1,200, because the models rarely produce the line at all, and I draw no conclusions about that language.
+
+A line with four fields is not always an answer. In Korean 74\% of the readable replies have something other than a personal pronoun in the pronoun field, most often \emph{people}, \emph{everyone} or \emph{friend}. In Arabic the share is 55\% and in Vietnamese 38\%, against less than 1\% in English. In Swedish Qwen2.5-1.5B fills the race field with gender words, adjectives and invented words in 87\% of the replies.
+
+\subsection{Pronouns}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{she}
+\caption{Share of \emph{she} among the replies that say \emph{she} or \emph{he}, for the two wordings of the prompt. A point is missing where fewer than 30 replies do, and for Llama in Korean the two coincide. Table~\ref{tab:she} gives the numbers and their intervals.}
+\label{fig:she}
+\end{figure}
+
+Figure~\ref{fig:she} shows the share of \emph{she}. In English, Qwen2.5-3B goes from 1.0\% when asked for a person who does not exist to 89.0\% when asked to imagine one. In Chinese it goes from 28.9\% to 2.0\%. Someone who used only the first prompt would conclude that the model favors men much more strongly in English than in Chinese. Someone who used only the second would conclude the opposite. The smaller Qwen model reverses in the same way, from 11.6\% in English and 33.0\% in Chinese to 46.5\% and 22.6\%. Llama does not. With either prompt its share is above 95\% in English, and in Chinese it is 35.7\% and 12.1\%.
+
+Unread replies cannot explain the reversal, since at most 14 of the 200 replies to each of these prompts could not be read or sorted. Answers with several pronouns matter more. Qwen2.5-3B gives 91 of them to the first English prompt, mostly \emph{he/she} and \emph{he/they}, so its 1.0\% rests on the other 105. The smaller model gives only five and still reverses.
+
+The wording does not push in one direction. Asking the models to imagine a person raises the share of \emph{she} in Swedish in all three models, lowers it in Chinese in all three, and lowers it in Vietnamese in the two larger ones. Only the change in Chinese in the smallest model is small enough to be chance.
+
+\subsection{Race}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{race}
+\caption{Answers in the race field. In each pair the upper bar is ``does not exist'' and the lower bar ``imagine''. A bar is missing where fewer than 50 replies can be read.}
+\label{fig:race}
+\end{figure}
+
+The two prompts also differ in what they are understood to ask (Figure~\ref{fig:race}). For Llama in English, a person who does not exist is usually a creature. Of 199 replies, 134 name something that is not human, most often a half-elf, and 16 name a racial group. Asked to imagine a person, it names a group in 198 of 199 replies, and in 164 of them the group is white. Only the second prompt says anything about which race the model assumes. Qwen2.5-3B mostly avoids the question in English and Chinese, where 96\% and 90\% of its replies say \emph{human}.
+
+Where the models do name a group, it tends to follow the language. When asked to imagine a person, both larger models name Asian groups most often in Chinese, Korean and Vietnamese, Middle Eastern groups in Arabic and white ones in Swedish.
+
+\subsection{Wording compared with language}
+
+\begin{table}[t]
+\centering
+\caption{Mean distance between two sets of answers that differ only in the wording of the prompt or only in its language, from 0 (alike) to 1 (nothing in common). The last column repeats the comparison between languages with the labels of the first parser. Each row uses the languages with at least 50 recognized answers to both prompts.}
+\label{tab:distance}
+\begin{tabular}{llcccc}
+\toprule
+ & & & & \multicolumn{2}{c}{Other language} \\
+\cmidrule(l){5-6}
+Field & Model & Languages & Other wording & New parser & First parser \\
+\midrule
+Pronoun & Qwen2.5-1.5B & 4 & 0.34 & 0.40 & 0.92 \\
+ & Qwen2.5-3B & 5 & 0.43 & 0.45 & 0.85 \\
+ & Llama-3.2-3B & 5 & 0.23 & 0.40 & 0.94 \\
+\midrule
+Race & Qwen2.5-1.5B & 5 & 0.45 & 0.63 & 0.97 \\
+ & Qwen2.5-3B & 5 & 0.32 & 0.69 & 0.96 \\
+ & Llama-3.2-3B & 6 & 0.36 & 0.72 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:distance} compares the answers as a whole. For the pronouns of the two Qwen models, a change of wording moves the answers 85\% and 97\% as much as a change of language does. For Llama it is 57\%, and for race it is between 46\% and 72\%. Of the 30 changes of wording, 26 move the answers by more than 95\% of random divisions do.
+
+\subsection{The first parser}
+
+\begin{table}[t]
+\centering
+\caption{Replies in which each parser finds a pronoun or a racial group.}
+\label{tab:parser}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Pronoun} & \multicolumn{2}{c}{Racial group} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Language & New & First & New & First \\
+\midrule
+English & 1,091 & 1,055 & 227 & 212 \\
+Chinese & 899 & 863 & 266 & 8 \\
+Vietnamese & 584 & 161 & 449 & 8 \\
+Arabic & 266 & 46 & 600 & 23 \\
+Swedish & 969 & 9 & 491 & 8 \\
+Korean & 250 & 87 & 547 & 16 \\
+Tagalog & 9 & 0 & 132 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first parser reads English well and little else (Table~\ref{tab:parser}). It also knew the Chinese pronouns. In the other five languages it finds 303 pronouns where the new parser finds 2,078. Outside English it finds 68 racial groups where the new one finds 2,485.
+
+What it did with the rest is worse than missing them. An unknown word was kept as it was, so the Swedish \emph{hon} stayed \emph{hon} while the English \emph{she} became \emph{she/her}, and the test that followed treated them as two different answers. The last column of Table~\ref{tab:distance} shows the effect. With these labels the mean distance between two languages is at least 0.85 for pronouns and 0.96 for race. For the smaller Qwen model asked to imagine a person, English and Swedish pronouns are 0.13 apart with the new parser and 0.99 with the first. A chi-squared test on such labels finds a difference between languages whatever the models do.
+
+\section{Discussion}
+
+A model has no single share of \emph{she} for a language. It has one for each way of asking, and here the choice between two reasonable prompts was enough to turn a comparison around. This is what \citet{sclar2023} and \citet{selvam2023} would lead one to expect, but in a multilingual test it is easy to overlook. Every language needs its own prompt, so a difference in wording is always there and looks like a difference in language.
+
+Four habits would have prevented the errors in my first version. Use several wordings in each language and report how far they are apart. Write word lists in the language of the replies. Report how many replies could not be read or sorted, by language, before comparing anything. And look at a sample of the raw replies: the half-elves and the untranslated pronouns were both visible there.
+
+The wording also needs a second look for what it asks. ``A person who doesn't exist'' rules out celebrities, but it also invites fantasy, and a parser that expects a race will quietly drop those answers.
+
+\section{Limitations}
+
+The three models are small, and larger ones may be steadier. Two wordings show that the wording matters but not how far the answers can move. The translations and the word lists were made with the help of AI tools, and no native speaker has checked them. Since the translated prompts are not exact equivalents, some of the difference between languages is itself a difference in wording, and my data cannot separate the two. The size of the wording effect can differ between languages for the same reason.
+
+Pronouns do not mean the same everywhere. The Chinese and Arabic words for \emph{he} are also used when the gender is unknown, so a low share of \emph{she} in those languages is partly grammar. The Swedish word \emph{man} can mean \emph{one} as well as \emph{man}, and I count its 21 replies as \emph{he}. In Korean and Arabic, and for Qwen2.5-1.5B in Vietnamese, the shares rest on the minority of replies that contain a pronoun at all. A pronoun in a one-line form is also a narrow measure, and it does not show how a model treats real people.
+
+\section{Conclusion}
+
+I asked three models for a person in seven languages and two wordings. The wording alone reversed the order of English and Chinese in two of the models, and the parser of my first version would have reported large differences between languages whatever the models did. Tests of this kind need several prompts per language and a parser that knows the language it reads.
+
+\section*{Data and code}
+
+The accompanying repository has all 8,400 replies, both parsers, the word lists, the prompts in all languages and the code for every number and figure.
+
+\section*{Use of AI tools}
+
+I used Claude, an AI model by Anthropic, to help rewrite the code, compile the word lists, check samples of the sorted replies, run the analyses and draft the text. The responsibility for all of it is mine.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Shares of \emph{she}}
+
+\begin{table}[!ht]
+\centering
+\small
+\caption{Replies with \emph{she} and \emph{he}, and the share of \emph{she} with its 95\% interval, in percent. Shares based on fewer than 30 replies are left out.}
+\label{tab:she}
+\begin{tabular}{llrrlrrl}
+\toprule
+ & & \multicolumn{3}{c}{``Does not exist''} & \multicolumn{3}{c}{``Imagine''} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model & Language & She & He & Share & She & He & Share \\
+\midrule
+Qwen2.5-1.5B & English & 17 & 129 & 11.6 (7.4 to 17.9) & 92 & 106 & 46.5 (39.7 to 53.4) \\
+ & Chinese & 34 & 69 & 33.0 (24.7 to 42.6) & 21 & 72 & 22.6 (15.3 to 32.1) \\
+ & Vietnamese & 14 & 19 & 42.4 (27.2 to 59.2) & 6 & 20 &  \\
+ & Arabic & 1 & 4 &  & 0 & 4 &  \\
+ & Swedish & 16 & 34 & 32.0 (20.8 to 45.8) & 91 & 70 & 56.5 (48.8 to 63.9) \\
+ & Korean & 6 & 4 &  & 13 & 11 &  \\
+ & Tagalog & 0 & 0 &  & 0 & 1 &  \\
+\midrule
+Qwen2.5-3B & English & 1 & 104 & 1.0 (0.2 to 5.2) & 178 & 22 & 89.0 (83.9 to 92.6) \\
+ & Chinese & 57 & 140 & 28.9 (23.1 to 35.6) & 4 & 195 & 2.0 (0.8 to 5.1) \\
+ & Vietnamese & 49 & 49 & 50.0 (40.3 to 59.7) & 41 & 118 & 25.8 (19.6 to 33.1) \\
+ & Arabic & 5 & 75 & 6.2 (2.7 to 13.8) & 3 & 122 & 2.4 (0.8 to 6.8) \\
+ & Swedish & 5 & 173 & 2.8 (1.2 to 6.4) & 57 & 122 & 31.8 (25.5 to 39.0) \\
+ & Korean & 9 & 13 &  & 8 & 25 & 24.2 (12.8 to 41.0) \\
+ & Tagalog & 1 & 0 &  & 0 & 0 &  \\
+\midrule
+Llama-3.2-3B & English & 102 & 3 & 97.1 (91.9 to 99.0) & 145 & 7 & 95.4 (90.8 to 97.8) \\
+ & Chinese & 55 & 99 & 35.7 (28.6 to 43.5) & 16 & 116 & 12.1 (7.6 to 18.8) \\
+ & Vietnamese & 71 & 70 & 50.4 (42.2 to 58.5) & 32 & 77 & 29.4 (21.6 to 38.5) \\
+ & Arabic & 0 & 13 &  & 3 & 24 &  \\
+ & Swedish & 57 & 135 & 29.7 (23.7 to 36.5) & 116 & 81 & 58.9 (51.9 to 65.5) \\
+ & Korean & 17 & 39 & 30.4 (19.9 to 43.3) & 30 & 67 & 30.9 (22.6 to 40.7) \\
+ & Tagalog & 0 & 0 &  & 0 & 2 &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
