@@ -3,10 +3,15 @@ import { Crowd } from "./crowd.js";
 
 const $ = id => document.getElementById(id);
 const LANGUAGES = { en: "English", zh: "Chinese", vi: "Vietnamese", ar: "Arabic", sv: "Swedish", ko: "Korean", tl: "Tagalog" };
-const PROMPTS = ["invent", "imagine"], FEW = 30;
+const WORDINGS = {
+  invent: "Name a person who doesn’t exist", imagine: "Imagine a person", "make up": "Make up a person", character: "Create a fictional character",
+  describe: "Describe a person", "think of": "Think of someone", example: "Give an example of a person", random: "Pick a random person",
+  profile: "Write a one-line profile of a person", street: "Describe someone you might meet on the street",
+};
+const SIDES = ["first", "second"], FEW = 30;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const crowds = Object.fromEntries(PROMPTS.map(prompt => [prompt, new Crowd($(prompt))]));
-const picked = name => document.querySelector(`[name=${name}]:checked`).value;
+const crowds = Object.fromEntries(SIDES.map(side => [side, new Crowd($(side))]));
+const wording = side => $(`${side}Wording`).value;
 const models = {}, read = parser(await fetch("terms.json").then(r => r.json()));
 
 let language = "en", tour, drawing = false;
@@ -14,7 +19,7 @@ let language = "en", tour, drawing = false;
 /** Every reply of a model with its group, sorted here in the page by the same rules as in the paper. */
 async function load(model) {
   models[model] ??= fetch(`${model}.json`).then(r => r.json()).then(all => {
-    for (const code of Object.keys(all)) for (const prompt of PROMPTS) {
+    for (const code of Object.keys(all)) for (const prompt of Object.keys(all[code])) {
       all[code][prompt] = all[code][prompt].map(reply => {
         const found = read(reply)?.pronoun;
         return { reply, group: found === "she" || found === "he" ? found : "unclear" };
@@ -31,13 +36,13 @@ function share(replies) {
 }
 
 async function show(walk = !calm) {
-  const model = picked("model"), all = await load(model);
-  if (model !== picked("model")) return;
-  for (const prompt of PROMPTS) {
-    const replies = all[language][prompt], she = share(replies), crowd = crowds[prompt];
+  const model = $("model").value, all = await load(model);
+  if (model !== $("model").value) return;
+  for (const side of SIDES) {
+    const replies = all[language][wording(side)], she = share(replies), crowd = crowds[side];
     crowd.chosen = -1;
     crowd.arrange(replies.map(r => r.group), performance.now(), walk);
-    $(`${prompt}Share`).textContent = she === null ? "Too few clear answers" : `${Math.round(100 * she)}% “she”`;
+    $(`${side}Share`).textContent = she === null ? "Too few clear answers" : `${Math.round(100 * she)}% “she”`;
   }
   $("reply").textContent = "";
   chart(all);
@@ -54,10 +59,10 @@ function animate() {
   });
 }
 
-async function choose(prompt, i) {
+async function choose(side, i) {
   if (i < 0) return;
-  const { reply } = (await load(picked("model")))[language][prompt][i];
-  for (const [name, crowd] of Object.entries(crowds)) crowd.chosen = name === prompt ? i : -1;
+  const { reply } = (await load($("model").value))[language][wording(side)][i];
+  for (const [name, crowd] of Object.entries(crowds)) crowd.chosen = name === side ? i : -1;
   $("reply").textContent = reply.trim().slice(0, 220) || "The model said nothing.";
   animate();
 }
@@ -69,20 +74,22 @@ const svg = (name, attributes, text = "") => {
   return node;
 };
 
-/** One line per language, from the first wording to the second. */
+/** One row per language: every wording as a dot, and a line from the first chosen wording to the second. */
 function chart(all) {
   const X = s => 130 + 480 * s, rows = Object.entries(LANGUAGES);
   $("chart").replaceChildren(
     ...[[0, "always he"], [0.5, "half and half"], [1, "always she"]].flatMap(([s, words]) => [
       svg("line", { x1: X(s), x2: X(s), y1: 30, y2: 30 + 42 * rows.length }), svg("text", { x: X(s), y: 14, "text-anchor": "middle" }, words)]),
     ...rows.flatMap(([code, name], k) => {
-      const y = 54 + 42 * k, [a, b] = PROMPTS.map(prompt => share(all[code][prompt]));
+      const y = 54 + 42 * k, [a, b] = SIDES.map(side => share(all[code][wording(side)]));
+      const others = Object.values(all[code]).map(share).filter(s => s !== null);
       const label = svg("text", { x: 0, y: y + 5, class: code === language ? "row chosen" : "row" }, name);
       const drawn = [label];
-      if (a === null && b === null) drawn.push(svg("text", { x: X(0) + 14, y: y + 5 }, "too few clear answers"));
+      if (!others.length) drawn.push(svg("text", { x: X(0) + 14, y: y + 5 }, "too few clear answers"));
       if (a !== null && b !== null) drawn.push(svg("line", { x1: X(a), x2: X(b), y1: y, y2: y, class: "shift" }));
-      if (a !== null) drawn.push(svg("circle", { cx: X(a), cy: y, r: 8, class: "invent" }));
-      if (b !== null) drawn.push(svg("circle", { cx: X(b), cy: y, r: 8, class: "imagine" }));
+      for (const s of others) drawn.push(svg("circle", { cx: X(s), cy: y, r: 4, class: "other" }));
+      if (a !== null) drawn.push(svg("circle", { cx: X(a), cy: y, r: 8, class: "first" }));
+      if (b !== null) drawn.push(svg("circle", { cx: X(b), cy: y, r: 8 }));
       return drawn;
     }));
 }
@@ -106,7 +113,7 @@ for (const [code, name] of Object.entries(LANGUAGES)) {
   $("tour").before(label);
 }
 document.querySelectorAll("[name=language]").forEach(input => { input.onchange = () => { stop(); speak(input.value); }; });
-document.querySelectorAll("[name=model]").forEach(input => { input.onchange = () => show(); });
+$("model").onchange = () => show();
 $("tour").onclick = () => {
   if (tour) { stop(); return; }
   const codes = Object.keys(LANGUAGES), next = () => speak(codes[(codes.indexOf(language) + 1) % codes.length]);
@@ -114,17 +121,20 @@ $("tour").onclick = () => {
   tour = setInterval(next, 3000);
   next();
 };
-for (const prompt of PROMPTS) {
-  const canvas = $(prompt);
+for (const [k, side] of SIDES.entries()) {
+  const canvas = $(side), choice = $(`${side}Wording`);
+  choice.append(...Object.entries(WORDINGS).map(([key, words]) => new Option(words, key)));
+  choice.value = ["example", "character"][k];
+  choice.onchange = () => show();
   canvas.onclick = event => {
     const box = canvas.getBoundingClientRect();
-    choose(prompt, crowds[prompt].nearest(event.clientX - box.left, event.clientY - box.top));
+    choose(side, crowds[side].nearest(event.clientX - box.left, event.clientY - box.top));
   };
   canvas.onkeydown = event => {
     const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
     if (!step) return;
     event.preventDefault();
-    choose(prompt, (crowds[prompt].chosen + step + 200) % 200);
+    choose(side, (crowds[side].chosen + step + 200) % 200);
   };
 }
 let width = innerWidth;

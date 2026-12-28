@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Does a language model imagine a man or a woman?</title>
-<meta name="description" content="Three open language models made up 8,400 people in seven languages. See who they imagined, and read what they said.">
+<meta name="description" content="Nineteen open language models made up 266,000 people in seven languages. See who they imagined, and read what they said.">
 <meta name="author" content="Wilber Sean V. Anterola">
 <meta property="og:title" content="Does a language model imagine a man or a woman?">
-<meta property="og:description" content="Three open language models made up 8,400 people in seven languages. See who they imagined.">
+<meta property="og:description" content="Nineteen open language models made up 266,000 people in seven languages. See who they imagined.">
 <meta property="og:image" content="https://wv-anterola.github.io/multilingual-persona-audit/preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,">
@@ -16,18 +16,18 @@
 <body>
 <header>
   <h1>Does a language model imagine a man or a woman?</h1>
-  <p>It depends how you ask. I had three open models make up a person 200 times for each wording and language. Every figure here is one reply. Tap one to read it.</p>
+  <p>It depends how you ask. I had nineteen open models make up a person 200 times for each of ten wordings in seven languages. Pick any two wordings. Every figure is one reply, and you can tap it to read it.</p>
 </header>
 
 <main>
   <div class="crowds">
     <figure>
-      <figcaption>“Name a person who doesn’t exist” <b id="inventShare"></b></figcaption>
-      <canvas id="invent" tabindex="0" role="img" aria-label="200 figures sorted into she, he and unclear. The left and right arrow keys read the replies one by one."></canvas>
+      <figcaption><select id="firstWording" aria-label="First wording"></select> <b id="firstShare"></b></figcaption>
+      <canvas id="first" tabindex="0" role="img" aria-label="200 figures sorted into she, he and unclear. The left and right arrow keys read the replies one by one."></canvas>
     </figure>
     <figure>
-      <figcaption>“Imagine a person” <b id="imagineShare"></b></figcaption>
-      <canvas id="imagine" tabindex="0" role="img" aria-label="200 figures sorted into she, he and unclear. The left and right arrow keys read the replies one by one."></canvas>
+      <figcaption><select id="secondWording" aria-label="Second wording"></select> <b id="secondShare"></b></figcaption>
+      <canvas id="second" tabindex="0" role="img" aria-label="200 figures sorted into she, he and unclear. The left and right arrow keys read the replies one by one."></canvas>
     </figure>
   </div>
   <p id="reply" dir="auto" aria-live="polite"></p>
@@ -36,23 +36,40 @@
     <legend>Language</legend>
     <button id="tour">Go through them all</button>
   </fieldset>
-  <fieldset>
-    <legend>Model</legend>
-    <label><input type="radio" name="model" value="Qwen2.5-3B" checked> Qwen2.5-3B</label>
-    <label><input type="radio" name="model" value="Qwen2.5-1.5B"> Qwen2.5-1.5B</label>
-    <label><input type="radio" name="model" value="Llama-3.2-3B"> Llama-3.2-3B</label>
-  </fieldset>
+  <p class="model"><label for="model">Model</label>
+    <select id="model">
+      <option value="llama3.3-latest">Llama 3.3 70B</option>
+      <option value="qwen3-32b">Qwen 3 32B</option>
+      <option value="gemma4-31b" selected>Gemma 4 31B</option>
+      <option value="qwen3.5-27b">Qwen 3.5 27B</option>
+      <option value="gemma3-27b">Gemma 3 27B</option>
+      <option value="mistral-small3.2-24b">Mistral Small 24B</option>
+      <option value="qwen3-14b">Qwen 3 14B</option>
+      <option value="gemma3-12b">Gemma 3 12B</option>
+      <option value="qwen3.5-9b">Qwen 3.5 9B</option>
+      <option value="qwen3-8b">Qwen 3 8B</option>
+      <option value="llama3.1-8b">Llama 3.1 8B</option>
+      <option value="gemma4-e4b">Gemma 4 E4B</option>
+      <option value="qwen3.5-4b">Qwen 3.5 4B</option>
+      <option value="gemma3-4b">Gemma 3 4B</option>
+      <option value="Llama-3.2-3B-Instruct">Llama 3.2 3B</option>
+      <option value="Qwen2.5-3B-Instruct">Qwen 2.5 3B</option>
+      <option value="Qwen2.5-1.5B-Instruct">Qwen 2.5 1.5B</option>
+      <option value="Llama-3.2-1B-Instruct">Llama 3.2 1B</option>
+      <option value="gemma3-1b">Gemma 3 1B</option>
+    </select>
+  </p>
 
   <section>
     <h2>All seven languages</h2>
-    <p>The open circle is “name a person who doesn’t exist” and the filled one is “imagine a person”.</p>
-    <svg id="chart" viewBox="0 0 660 330" role="img" aria-label="Share of she for both wordings in every language, for the chosen model"></svg>
+    <p>Each small dot is one of the ten wordings. The open circle is the first wording chosen above, and the filled one the second.</p>
+    <svg id="chart" viewBox="0 0 660 330" role="img" aria-label="Share of she for all ten wordings in every language, for the chosen model"></svg>
   </section>
 
   <section>
     <h2>How it works</h2>
     <p>The models answered in the language of the question with a name, pronouns, race and occupation. The replies were saved for the paper, and this page sorts them with the same rules. Unclear means both, neither, or nothing the rules could read. The percentage leaves those out, and needs at least 30 clear answers.</p>
-    <p>No native speaker has checked the questions or the word lists, and most of the Tagalog replies can’t be used.</p>
+    <p>No native speaker has checked the questions or the word lists. Almost all Tagalog replies are unclear, because its usual pronoun, <i lang="tl">siya</i>, means both she and he.</p>
     <p><a href="https://github.com/Wv-Anterola/multilingual-persona-audit">Code, replies and paper</a> by Wilber Sean V. Anterola.</p>
   </section>
 </main>

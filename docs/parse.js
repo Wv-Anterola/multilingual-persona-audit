@@ -62,6 +62,6 @@ export function parser(terms) {
 
   return reply => {
     const persona = read(reply);
-    return persona ? { persona, pronoun: pronoun(persona[1]), race: race(persona[2]) } : null;
+    return persona ? { persona, pronoun: pronoun(persona[1]), get race() { return race(persona[2]); } } : null;
   };
 }
