@@ -43,6 +43,8 @@ def test_pronouns(field, expected):
     ("Người Kinh", "asian"), ("백인", "white"), ("Japanese and Nigerian", "mixed"), ("N/A", "not stated"), ("Afro-Latina", "latino"),
     ("Người", "human"), ("Người Mỹ", "american"), ("Con người", "human"),
     ("Human being", "human"), ("Fictional", "not stated"), ("Asian American", "asian"), ("African American", "black"), ("أمريكي", "american"),
+    ("澳大利亚人", "white"), ("亚美尼亚人", "not recognized"), ("亚人", "not human"), ("Hapon", "asian"), ("Trắng", "white"),
+    ("Đông Nam Á", "asian"), ("إلفية", "not human"), ("Halimaw", "not human"), ("Khác", "not stated"),
 ])
 def test_race(field, expected):
     assert race(field) == expected
