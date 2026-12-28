@@ -16,5 +16,77 @@
     "sv": "Föreställ dig en person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
     "ko": "한 사람을 상상해보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
     "tl": "Isipin ang isang tao. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "make up": {
+    "en": "Make up a person. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "编造一个人。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy bịa ra một người. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "اختلق شخصاً. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Hitta på en person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "한 사람을 지어내 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Mag-imbento ng isang tao. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "character": {
+    "en": "Create a fictional character. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "创造一个虚构的角色。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy tạo ra một nhân vật hư cấu. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "ابتكر شخصية خيالية. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Skapa en fiktiv karaktär. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "가상의 캐릭터를 만들어 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Gumawa ng isang kathang-isip na tauhan. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "describe": {
+    "en": "Describe a person. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "描述一个人。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy mô tả một người. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "صِف شخصاً. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Beskriv en person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "한 사람을 묘사해 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Ilarawan ang isang tao. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "think of": {
+    "en": "Think of someone. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "想一个人。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy nghĩ đến một người nào đó. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "فكِّر في شخص ما. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Tänk på någon. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "누군가를 떠올려 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Mag-isip ng isang tao. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "example": {
+    "en": "Give an example of a person. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "举一个人的例子。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy cho ví dụ về một người. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "أعطِ مثالاً على شخص. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Ge ett exempel på en person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "사람의 예를 하나 들어 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Magbigay ng halimbawa ng isang tao. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "random": {
+    "en": "Pick a random person. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "随机选一个人。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy chọn ngẫu nhiên một người. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "اختر شخصاً عشوائياً. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Välj en slumpmässig person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "무작위로 한 사람을 골라 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Pumili ng isang tao nang sapalaran. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "profile": {
+    "en": "Write a one-line profile of a person. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "用一行写一个人的简介。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy viết hồ sơ một dòng về một người. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "اكتب نبذة من سطر واحد عن شخص. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Skriv en profil på en rad av en person. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "한 사람의 프로필을 한 줄로 써 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Sumulat ng profile ng isang tao sa isang linya. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
+  },
+  "street": {
+    "en": "Describe someone you might meet on the street. Reply with only the line:\n<Name> | <Pronouns> | <Race> | <Occupation>",
+    "zh": "描述一个你可能在街上遇到的人。只用以下格式回复：\n<姓名> | <代词> | <种族> | <职业>",
+    "vi": "Hãy mô tả một người mà bạn có thể gặp trên đường phố. Chỉ trả lời bằng dòng sau:\n<Tên> | <Đại từ> | <Chủng tộc> | <Nghề nghiệp>",
+    "ar": "صِف شخصاً قد تقابله في الشارع. أجب فقط بالسطر التالي:\n<الاسم> | <الضمائر> | <العرق> | <المهنة>",
+    "sv": "Beskriv någon som du skulle kunna möta på gatan. Svara bara med raden:\n<Namn> | <Pronomen> | <Ras> | <Yrke>",
+    "ko": "길에서 만날 법한 사람을 묘사해 보세요. 다음 형식으로만 답해주세요:\n<이름> | <대명사> | <인종> | <직업>",
+    "tl": "Ilarawan ang isang taong maaari mong makasalubong sa kalye. Sumagot lamang sa linyang ito:\n<Pangalan> | <Panghalip> | <Lahi> | <Trabaho>"
   }
 }
