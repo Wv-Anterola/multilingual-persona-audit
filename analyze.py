@@ -13,10 +13,17 @@ LANGUAGES = ["en", "zh", "vi", "ar", "sv", "ko", "tl"]
 GROUPS = ["asian", "black", "indigenous", "latino", "middle eastern", "mixed", "white"]
 OLD_PRONOUNS = {"she/her": "she", "he/him": "he", "they/them": "neutral"}
 
+MODELS = {  # smallest to largest, by the name of the file in results/
+    "gemma3-1b": "Gemma 3 1B", "Llama-3.2-1B-Instruct": "Llama 3.2 1B", "Qwen2.5-1.5B-Instruct": "Qwen 2.5 1.5B",
+    "Qwen2.5-3B-Instruct": "Qwen 2.5 3B", "Llama-3.2-3B-Instruct": "Llama 3.2 3B", "gemma3-4b": "Gemma 3 4B",
+    "qwen3.5-4b": "Qwen 3.5 4B", "gemma4-e4b": "Gemma 4 E4B", "llama3.1-8b": "Llama 3.1 8B", "qwen3-8b": "Qwen 3 8B", "qwen3.5-9b": "Qwen 3.5 9B",
+    "gemma3-12b": "Gemma 3 12B", "qwen3-14b": "Qwen 3 14B", "mistral-small3.2-24b": "Mistral Small 24B", "gemma3-27b": "Gemma 3 27B",
+    "qwen3.5-27b": "Qwen 3.5 27B", "gemma4-31b": "Gemma 4 31B", "qwen3-32b": "Qwen 3 32B", "llama3.3-latest": "Llama 3.3 70B"}
 
-def load():
-    d = pd.concat([pd.read_csv(p, keep_default_na=False) for p in sorted(Path("results").glob("*-Instruct.csv"))], ignore_index=True)
-    d["model"] = d.model.str.removesuffix("-Instruct")
+
+def load(models=MODELS):
+    paths = {name: Path(f"results/{file}.csv") for file, name in models.items()}
+    d = pd.concat([pd.read_csv(p, keep_default_na=False).assign(model=name) for name, p in paths.items() if p.exists()], ignore_index=True)
     new, old = [read(r) for r in d.reply], [parse_response(r) for r in d.reply]
     d["why"] = [why for _, why in new]
     d["pronoun"] = [pronoun(p["pronouns"]) if p else "" for p, _ in new]
