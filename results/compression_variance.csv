@@ -1,0 +1,57 @@
+quantity,estimate,low,high,answer,copy
+language (points),4.8338,0.0912,9.8084,names a people,4-bit
+wording (points),8.8592,0.0912,14.9027,names a people,4-bit
+language and wording (points),15.9299,12.9481,18.6947,names a people,4-bit
+share of a single-wording comparison due to wording,0.9157,0.6963,1.0000,names a people,4-bit
+reliability with 1,0.0843,0.0000,0.3037,names a people,4-bit
+error of a difference with 1 (points),22.5283,18.3114,26.4383,names a people,4-bit
+reliability with 2,0.1555,0.0001,0.4658,names a people,4-bit
+error of a difference with 2 (points),15.9299,12.9481,18.6947,names a people,4-bit
+reliability with 5,0.3152,0.0001,0.6855,names a people,4-bit
+error of a difference with 5 (points),10.0750,8.1891,11.8236,names a people,4-bit
+reliability with 10,0.4794,0.0003,0.8134,names a people,4-bit
+error of a difference with 10 (points),7.1241,5.7906,8.3605,names a people,4-bit
+reliability with 20,0.6481,0.0005,0.8971,names a people,4-bit
+error of a difference with 20 (points),5.0375,4.0945,5.9118,names a people,4-bit
+language (points),5.8110,0.0912,10.2867,names a people,full
+wording (points),9.2475,0.0912,14.1737,names a people,full
+language and wording (points),15.7240,12.8065,18.2690,names a people,full
+share of a single-wording comparison due to wording,0.8798,0.6938,1.0000,names a people,full
+reliability with 1,0.1202,0.0000,0.3062,names a people,full
+error of a difference with 1 (points),22.2371,18.1111,25.8362,names a people,full
+reliability with 2,0.2145,0.0001,0.4688,names a people,full
+error of a difference with 2 (points),15.7240,12.8065,18.2690,names a people,full
+reliability with 5,0.4058,0.0001,0.6881,names a people,full
+error of a difference with 5 (points),9.9447,8.0995,11.5543,names a people,full
+reliability with 10,0.5773,0.0003,0.8152,names a people,full
+error of a difference with 10 (points),7.0320,5.7272,8.1701,names a people,full
+reliability with 20,0.7320,0.0006,0.8982,names a people,full
+error of a difference with 20 (points),4.9724,4.0498,5.7772,names a people,full
+language (points),24.0149,8.3144,38.9028,she,4-bit
+wording (points),7.7134,0.0912,12.6390,she,4-bit
+language and wording (points),12.9121,9.7040,15.2076,she,4-bit
+share of a single-wording comparison due to wording,0.2243,0.0759,0.6688,she,4-bit
+reliability with 1,0.7757,0.3312,0.9241,she,4-bit
+error of a difference with 1 (points),18.2605,13.7236,21.5068,she,4-bit
+reliability with 2,0.8737,0.4975,0.9605,she,4-bit
+error of a difference with 2 (points),12.9121,9.7040,15.2076,she,4-bit
+reliability with 5,0.9453,0.7122,0.9838,she,4-bit
+error of a difference with 5 (points),8.1664,6.1374,9.6182,she,4-bit
+reliability with 10,0.9719,0.8318,0.9919,she,4-bit
+error of a difference with 10 (points),5.7745,4.3398,6.8011,she,4-bit
+reliability with 20,0.9858,0.9082,0.9959,she,4-bit
+error of a difference with 20 (points),4.0832,3.0687,4.8091,she,4-bit
+language (points),23.4164,8.9447,36.2606,she,full
+wording (points),6.0910,0.0912,10.9117,she,full
+language and wording (points),12.2276,9.1664,14.5242,she,full
+share of a single-wording comparison due to wording,0.2143,0.0801,0.6449,she,full
+reliability with 1,0.7857,0.3551,0.9199,she,full
+error of a difference with 1 (points),17.2925,12.9633,20.5403,she,full
+reliability with 2,0.8800,0.5240,0.9583,she,full
+error of a difference with 2 (points),12.2276,9.1664,14.5242,she,full
+reliability with 5,0.9483,0.7334,0.9829,she,full
+error of a difference with 5 (points),7.7334,5.7974,9.1859,she,full
+reliability with 10,0.9735,0.8462,0.9914,she,full
+error of a difference with 10 (points),5.4684,4.0993,6.4954,she,full
+reliability with 20,0.9865,0.9167,0.9957,she,full
+error of a difference with 20 (points),3.8667,2.8987,4.5929,she,full
