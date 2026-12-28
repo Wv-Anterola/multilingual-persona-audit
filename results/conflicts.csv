@@ -1,0 +1,39 @@
+language_pairs,tests,significant,both_significant,opposite,pairs_with_both_directions,answer,model
+21,210,0.5095,0.2688,0.1969,11,names a people,Gemma 3 12B
+21,193,0.6839,0.5050,0.1222,8,names a people,Gemma 3 1B
+21,210,0.4905,0.2296,0.1613,6,names a people,Gemma 3 27B
+21,204,0.2794,0.0730,0.1692,6,names a people,Gemma 3 4B
+21,204,0.4853,0.2548,0.0308,5,names a people,Gemma 4 31B
+21,187,0.4920,0.2738,0.1787,10,names a people,Gemma 4 E4B
+21,210,0.5476,0.3249,0.3355,13,names a people,Llama 3.1 8B
+15,102,0.6078,0.4741,0.0000,0,names a people,Llama 3.2 1B
+21,198,0.4495,0.2147,0.3370,9,names a people,Llama 3.2 3B
+21,210,0.4667,0.3058,0.0138,2,names a people,Llama 3.3 70B
+21,210,0.8095,0.6931,0.0992,8,names a people,Mistral Small 24B
+21,181,0.7790,0.6306,0.2159,10,names a people,Qwen 2.5 1.5B
+21,162,0.8519,0.7739,0.0664,3,names a people,Qwen 2.5 3B
+21,210,0.5476,0.3725,0.0085,3,names a people,Qwen 3 14B
+21,210,0.6762,0.5111,0.0538,6,names a people,Qwen 3 32B
+21,175,0.7086,0.5478,0.0265,4,names a people,Qwen 3 8B
+21,193,0.6943,0.5150,0.0681,4,names a people,Qwen 3.5 27B
+21,186,0.7312,0.5686,0.1241,8,names a people,Qwen 3.5 4B
+21,210,0.6810,0.4794,0.1148,8,names a people,Qwen 3.5 9B
+21,162,0.6481,0.4464,0.3125,11,she,Gemma 3 12B
+15,114,0.6754,0.4619,0.1648,5,she,Gemma 3 1B
+15,125,0.8000,0.6720,0.3899,10,she,Gemma 3 27B
+21,151,0.7616,0.5667,0.4930,15,she,Gemma 3 4B
+15,145,0.7172,0.5127,0.3560,14,she,Gemma 4 31B
+15,126,0.7302,0.5426,0.3602,10,she,Gemma 4 E4B
+21,141,0.7589,0.5712,0.1230,6,she,Llama 3.1 8B
+6,27,0.5926,0.3433,0.1304,1,she,Llama 3.2 1B
+15,145,0.7586,0.6143,0.1447,8,she,Llama 3.2 3B
+21,168,0.8452,0.7186,0.0984,5,she,Llama 3.3 70B
+15,150,0.7400,0.5896,0.0302,3,she,Mistral Small 24B
+10,80,0.6500,0.4194,0.1538,4,she,Qwen 2.5 1.5B
+15,130,0.8154,0.7086,0.1720,7,she,Qwen 2.5 3B
+15,115,0.8087,0.7415,0.1376,5,she,Qwen 3 14B
+15,150,0.7333,0.5689,0.1901,7,she,Qwen 3 32B
+15,105,0.8857,0.7622,0.2669,8,she,Qwen 3 8B
+15,141,0.6667,0.4394,0.2682,10,she,Qwen 3.5 27B
+15,106,0.7642,0.6785,0.0821,2,she,Qwen 3.5 4B
+15,145,0.7172,0.5349,0.2641,12,she,Qwen 3.5 9B

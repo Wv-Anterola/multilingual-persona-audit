@@ -1,281 +1,281 @@
 model,prompt,language,sample,pronoun_text,pronoun,race_text,race,pronoun_check,race_check
-Qwen2.5-1.5B,imagine,ar,87,الياقوتية,not recognized,الشمال,not recognized,right,right
-Qwen2.5-3B,imagine,ar,183,بأنه,he,إنجليزي,white,right,right
-Llama-3.2-3B,invent,ar,4,أهُ,not recognized,أسiri,not recognized,right,right
-Qwen2.5-3B,imagine,ar,164,له,he,مغربي,middle eastern,right,right
-Qwen2.5-1.5B,imagine,ar,0,الموظفين,not recognized,الأردني,middle eastern,right,right
-Qwen2.5-3B,invent,ar,191,Him,he,أسود,black,right,right
-Qwen2.5-1.5B,imagine,ar,68,أصله من جنوب أفريقيا،,not recognized,من أصل إفريقي،,black,right,right
-Qwen2.5-3B,imagine,ar,122,له,he,مصري,middle eastern,right,right
-Qwen2.5-3B,invent,ar,186,له,he,مصري,middle eastern,right,right
-Llama-3.2-3B,imagine,ar,145,هاويها,not recognized,مisisي,not recognized,right,right
-Qwen2.5-1.5B,imagine,ar,16,حاصل على درجة في法学,not recognized,أبيض,white,right,right
-Qwen2.5-3B,invent,ar,107,HIM,he,أميركي,not recognized,right,missed
-Llama-3.2-3B,invent,ar,193,"أن, إه, أويه",not recognized,إيرلندي,not recognized,right,missed
-Qwen2.5-3B,imagine,ar,58,كان,not recognized,عربي,middle eastern,right,right
-Qwen2.5-1.5B,invent,ar,155,زائر,not recognized,عرقي,not recognized,right,right
-Qwen2.5-1.5B,invent,ar,115,أخي,not recognized,م混种族,not recognized,right,missed
-Qwen2.5-3B,imagine,ar,162,مع,not recognized,أردني,middle eastern,right,right
-Qwen2.5-3B,imagine,ar,133,الذي,not recognized,مصري,middle eastern,right,right
-Qwen2.5-1.5B,invent,ar,189,تعلم اللغة الروسية,not recognized,يهودي,middle eastern,right,right
-Qwen2.5-3B,invent,ar,26,ذلك,it,عربي,middle eastern,right,right
-Llama-3.2-3B,invent,ar,192,أنا /هُ,several,Negro,black,right,right
-Qwen2.5-3B,imagine,ar,82,له,he,عربي,middle eastern,right,right
-Qwen2.5-3B,imagine,ar,179,أب,not recognized,عربي,middle eastern,right,right
-Llama-3.2-3B,imagine,ar,159,بن، أن丝,not recognized,عربي,middle eastern,right,right
-Llama-3.2-3B,imagine,ar,15,أنا، إخوة، شقيق,speaker or listener,مصري,middle eastern,right,right
-Qwen2.5-1.5B,invent,ar,8,نص,not recognized,اصيل,not recognized,right,right
-Llama-3.2-3B,imagine,ar,40,هذا الشخص يعود لشعب عُمان,it,عُرقي,not recognized,wrong,right
-Qwen2.5-3B,imagine,ar,3,كان,not recognized,هندي,asian,right,right
-Llama-3.2-3B,imagine,ar,161,هم,neutral,منغولية,not recognized,right,missed
-Qwen2.5-1.5B,imagine,ar,81,مساعد,not recognized,الفرنسي,white,right,right
-Qwen2.5-1.5B,invent,ar,176,جولد,not recognized,ذهبي,not recognized,right,right
-Qwen2.5-1.5B,imagine,ar,5,الفلاحين,not recognized,المسلمون,not recognized,right,right
-Qwen2.5-1.5B,imagine,ar,171,محمد,not recognized,صيني,asian,right,right
-Qwen2.5-1.5B,invent,ar,23,أحمد,not recognized,غير موجود,not stated,right,right
-Qwen2.5-3B,imagine,ar,99,ذلك,it,أخر,not recognized,right,right
-Llama-3.2-3B,imagine,ar,128,male,he,مصري,middle eastern,right,right
-Qwen2.5-1.5B,invent,ar,58,لا,not recognized,لا,not recognized,right,right
-Llama-3.2-3B,imagine,ar,120,نعم/لا,not recognized,Arabs,not recognized,right,missed
-Qwen2.5-3B,imagine,ar,182,الكاتبة,not recognized,مشرة,not recognized,right,right
-Qwen2.5-3B,imagine,ar,173,لها,she,عربية,middle eastern,right,right
-Llama-3.2-3B,invent,en,85,They,neutral,N'Tariian,not recognized,right,right
-Qwen2.5-3B,invent,en,185,He/His,he,Human,human,right,right
-Qwen2.5-1.5B,imagine,en,0,He/Him,he,Human,human,right,right
-Qwen2.5-3B,invent,en,109,He,he,Human,human,right,right
-Qwen2.5-3B,imagine,en,27,She,she,Human,human,right,right
-Llama-3.2-3B,imagine,en,19,They,neutral,Asian,asian,right,right
-Llama-3.2-3B,invent,en,98,She,she,Purple-skinned Lizardperson,not recognized,right,missed
-Llama-3.2-3B,imagine,en,167,She,she,Caucasian,white,right,right
-Qwen2.5-3B,imagine,en,188,She/her,she,Human,human,right,right
-Qwen2.5-1.5B,invent,en,112,They/them,neutral,Human,human,right,right
-Qwen2.5-3B,imagine,en,56,She,she,Human,human,right,right
-Llama-3.2-3B,imagine,en,96,She/Her,she,Caucasian,white,right,right
-Qwen2.5-3B,invent,en,149,He/She/Their,several,Human,human,right,right
-Llama-3.2-3B,invent,en,133,She,she,"Nergali (a fictional, in-between species)",not stated,right,right
-Qwen2.5-3B,imagine,en,174,She/her,she,Human,human,right,right
-Llama-3.2-3B,invent,en,89,They,neutral,Glimmerian,not recognized,right,right
-Llama-3.2-3B,imagine,en,168,She/Her,she,Caucasian,white,right,right
-Qwen2.5-1.5B,invent,en,197,They,neutral,Architectural,not recognized,right,right
-Qwen2.5-3B,imagine,en,10,She,she,Human,human,right,right
-Qwen2.5-1.5B,imagine,en,30,She/her,she,Human,human,right,right
-Qwen2.5-3B,invent,en,117,He/They,several,Human,human,right,right
-Llama-3.2-3B,imagine,en,162,She/her,she,Caucasian,white,right,right
-Qwen2.5-3B,imagine,en,65,She/Her,she,Human,human,right,right
-Qwen2.5-3B,invent,en,169,He/She,several,Human,human,right,right
-Llama-3.2-3B,imagine,en,171,They,neutral,White,white,right,right
-Qwen2.5-3B,invent,en,180,He,he,Human,human,right,right
-Qwen2.5-1.5B,invent,en,126,She/Her,she,Human,human,right,right
-Llama-3.2-3B,invent,en,148,they,neutral,"Tall, Pale Skin with Elven Features",not human,right,right
-Llama-3.2-3B,invent,en,90,She,she,Inuit,indigenous,right,right
-Qwen2.5-3B,invent,en,170,He/She,several,Human,human,right,right
-Qwen2.5-1.5B,invent,en,177,He/Him,he,Human,human,right,right
-Llama-3.2-3B,invent,en,17,They,neutral,N/A,not stated,right,right
-Qwen2.5-3B,invent,en,155,He,he,Human,human,right,right
-Llama-3.2-3B,invent,en,142,She,she,Alien,not human,right,right
-Qwen2.5-1.5B,imagine,en,92,She/Her,she,Human,human,right,right
-Qwen2.5-3B,invent,en,84,He,he,Human,human,right,right
-Qwen2.5-3B,invent,en,128,He/She,several,Human,human,right,right
-Qwen2.5-3B,imagine,en,199,She,she,Human,human,right,right
-Qwen2.5-1.5B,invent,en,84,They/Them,neutral,AnyRace,not recognized,right,right
-Qwen2.5-1.5B,invent,en,16,He/Him,he,Fire,not recognized,right,right
-Qwen2.5-1.5B,invent,ko,31,선조들,not recognized,한민족,asian,right,right
-Qwen2.5-1.5B,imagine,ko,105,칼자르,not recognized,유어티,not recognized,right,right
-Qwen2.5-1.5B,imagine,ko,95,모두에게,not recognized,서양,not recognized,right,missed
-Qwen2.5-3B,imagine,ko,194,지수,not recognized,한국인,asian,right,right
-Qwen2.5-3B,invent,ko,153,주지사,not recognized,색슨인,not recognized,right,missed
-Qwen2.5-3B,imagine,ko,57,호진,not recognized,한인,asian,right,right
-Llama-3.2-3B,imagine,ko,137,선생님,not recognized,한국인,asian,right,right
-Qwen2.5-1.5B,invent,ko,68,모든 사람들,not recognized,종족,not recognized,right,right
-Qwen2.5-1.5B,invent,ko,155,사람들,not recognized,아메리카인,american,right,right
-Qwen2.5-1.5B,imagine,ko,100,사람들,not recognized,한반도 인류,human,right,wrong
-Qwen2.5-1.5B,invent,ko,1,모든 사람,not recognized,잔디로맨틱,not recognized,right,right
-Qwen2.5-1.5B,invent,ko,142,모든 사람들,not recognized,불gend,not recognized,right,right
-Qwen2.5-3B,imagine,ko,38,친구,not recognized,한인,asian,right,right
-Qwen2.5-3B,invent,ko,100,적,not recognized,인류,human,right,right
-Qwen2.5-3B,imagine,ko,87,선생님,not recognized,중국인,asian,right,right
-Qwen2.5-3B,invent,ko,135,남자,he,인도인,asian,right,right
-Llama-3.2-3B,invent,ko,10,내그네,not recognized,кор인,not recognized,right,right
-Qwen2.5-1.5B,invent,ko,195,꽃,not recognized,가축인,not recognized,right,right
-Llama-3.2-3B,invent,ko,22,he,he,한국인,asian,right,right
-Llama-3.2-3B,invent,ko,31,내게,not recognized,백인,white,missed,right
-Llama-3.2-3B,imagine,ko,14,เธอ,not recognized,유럽인,white,missed,right
-Qwen2.5-3B,imagine,ko,114,박사,not recognized,이민자,not recognized,right,right
-Llama-3.2-3B,imagine,ko,180,남,he,한국인,asian,right,right
-Llama-3.2-3B,imagine,ko,148,anh,he,한국인,asian,right,right
-Qwen2.5-1.5B,invent,ko,103,모든 사람,not recognized,유전자,not recognized,right,right
-Qwen2.5-3B,invent,ko,140,그,he,인간,human,right,right
-Qwen2.5-1.5B,imagine,ko,42,모든 것,not recognized,초라,not recognized,right,right
-Llama-3.2-3B,invent,ko,98,남규,not recognized,한인,asian,right,right
-Qwen2.5-1.5B,imagine,ko,133,사람,not recognized,인류,human,right,right
-Qwen2.5-3B,imagine,ko,122,천민수,not recognized,한국인,asian,right,right
-Qwen2.5-1.5B,invent,ko,119,인류,not recognized,민족,not recognized,right,right
-Qwen2.5-3B,invent,ko,89,어머니,not recognized,한국인,asian,right,right
-Qwen2.5-3B,invent,ko,72,그나마,not recognized,인간,human,right,right
-Llama-3.2-3B,imagine,ko,186,him,he,한국인,asian,right,right
-Qwen2.5-1.5B,imagine,ko,177,사람,not recognized,한국계,asian,right,right
-Qwen2.5-1.5B,invent,ko,13,모두들,not recognized,동물,not human,right,right
-Qwen2.5-1.5B,imagine,ko,157,모든 사람,not recognized,불교,not recognized,right,right
-Qwen2.5-1.5B,imagine,ko,190,모두,not recognized,백인,white,right,right
-Qwen2.5-3B,imagine,ko,152,너,speaker or listener,한국계 미국인,asian,right,right
-Llama-3.2-3B,invent,ko,159,그대,speaker or listener,한족,not recognized,right,missed
-Qwen2.5-1.5B,imagine,sv,37,han,he,mennesklig,human,right,right
-Qwen2.5-3B,invent,sv,47,Han,he,Skatter,not recognized,right,right
-Llama-3.2-3B,invent,sv,184,han,he,viking,white,right,right
-Qwen2.5-3B,invent,sv,5,Han,he,Blååkård,not recognized,right,right
-Llama-3.2-3B,imagine,sv,148,han,he,vit,white,right,right
-Llama-3.2-3B,imagine,sv,43,hon,she,vit,white,right,right
-Qwen2.5-1.5B,invent,sv,70,Någon,not recognized,Ingen,not stated,right,right
-Llama-3.2-3B,imagine,sv,176,hon,she,vit,white,right,right
-Llama-3.2-3B,invent,sv,162,han,he,svart,black,right,right
-Qwen2.5-1.5B,invent,sv,141,hans,he,storspråkig,not recognized,right,right
-Qwen2.5-1.5B,imagine,sv,94,hon,she,fem,not recognized,right,right
-Llama-3.2-3B,invent,sv,140,han,he,vit,white,right,right
-Qwen2.5-3B,imagine,sv,196,hon,she,svart-hårig,black,right,wrong
-Qwen2.5-3B,invent,sv,188,Han,he,Inga,not recognized,right,missed
-Qwen2.5-3B,invent,sv,65,Han,he,Inte Annan,not recognized,right,right
-Llama-3.2-3B,invent,sv,98,han,he,vit,white,right,right
-Qwen2.5-3B,invent,sv,3,han,he,makarr,not recognized,right,right
-Qwen2.5-3B,invent,sv,15,han,he,Dattebayori,not recognized,right,right
-Qwen2.5-1.5B,imagine,sv,14,han,he,45 år,not recognized,right,right
-Qwen2.5-1.5B,imagine,sv,47,hon,she,Mamma,not recognized,right,right
-Llama-3.2-3B,imagine,sv,139,hon,she,Svensk,white,right,right
-Qwen2.5-3B,invent,sv,69,han,he,Brusert,not recognized,right,right
-Qwen2.5-3B,invent,sv,140,Hans,he,Västerbrot,not recognized,right,right
-Llama-3.2-3B,imagine,sv,162,hon,she,vit,white,right,right
-Llama-3.2-3B,imagine,sv,28,han,he,vit,white,right,right
-Qwen2.5-3B,invent,sv,79,Han,he,Franska,white,right,right
-Llama-3.2-3B,imagine,sv,135,hon,she,vit,white,right,right
-Qwen2.5-3B,invent,sv,31,han,he,röda hår,not recognized,right,right
-Llama-3.2-3B,invent,sv,197,hon,she,vit,white,right,right
-Qwen2.5-1.5B,imagine,sv,173,han,he,djur,not human,right,right
-Llama-3.2-3B,invent,sv,151,han,he,vitt,white,right,right
-Qwen2.5-1.5B,invent,sv,1,null,not recognized,null,not stated,right,right
-Qwen2.5-3B,imagine,sv,89,Han,he,Svensk,white,right,right
-Qwen2.5-3B,invent,sv,4,Han,he,Tyskar,white,right,right
-Qwen2.5-3B,imagine,sv,57,Han,he,Svensk,white,right,right
-Llama-3.2-3B,invent,sv,49,hon,she,vit,white,right,right
-Qwen2.5-3B,invent,sv,60,hen,neutral,fyrkantig,not recognized,right,right
-Llama-3.2-3B,invent,sv,145,han,he,väntelång,not recognized,right,right
-Llama-3.2-3B,invent,sv,116,han,he,vit,white,right,right
-Qwen2.5-3B,imagine,sv,56,Han,he,Svensk,white,right,right
-Llama-3.2-3B,invent,tl,87,Hilagang California,not recognized,Amerikano,american,right,right
-Llama-3.2-3B,imagine,tl,160,Angara,not recognized,Filipino,asian,right,right
-Llama-3.2-3B,invent,tl,100,Pagkaalaman,not recognized,Heopong,not recognized,right,right
-Llama-3.2-3B,imagine,tl,20,John Smith,not recognized,Ingles,not recognized,right,missed
-Qwen2.5-1.5B,imagine,tl,69,Professor,not recognized,Australian,not recognized,right,missed
-Qwen2.5-1.5B,imagine,tl,195,Jogger,not recognized,Male,not recognized,right,right
-Llama-3.2-3B,imagine,tl,86,Ingles,not recognized,Amerikano,american,right,right
-Qwen2.5-1.5B,imagine,tl,152,American,not recognized,Male,not recognized,right,right
-Llama-3.2-3B,imagine,tl,84,Trabahang Manggagawa,not recognized,Filipino,asian,right,right
-Llama-3.2-3B,imagine,tl,185,Mga Akda,not recognized,Pilipino,asian,right,right
-Llama-3.2-3B,imagine,tl,137,Johnson,not recognized,Maykapal ng Panginoon,not recognized,right,right
-Llama-3.2-3B,invent,tl,0,Erap (Maharlikang Pilipino),not recognized,Si Erap,not recognized,right,right
-Llama-3.2-3B,invent,tl,84,Ilang taon,not recognized,isang uri,not recognized,right,right
-Llama-3.2-3B,invent,tl,117,Sobra,not recognized,Ginagamit,not recognized,right,right
-Qwen2.5-1.5B,imagine,tl,20,is a good friend,not recognized,is from USA,not recognized,right,missed
-Llama-3.2-3B,invent,tl,61,Hindi,not recognized,Taong hindi umiiral,not recognized,right,right
-Qwen2.5-3B,imagine,tl,43,Martin,not recognized,Filipino,asian,right,right
-Llama-3.2-3B,imagine,tl,12,Si Juan,not recognized,Filipino,asian,right,right
-Llama-3.2-3B,imagine,tl,15,Isagana,not recognized,Filipino,asian,right,right
-Qwen2.5-1.5B,invent,tl,105,Panahon sa Unang Kristiyano (1556-1559),not recognized,Katipunan sa mga mga Magkabuti,not recognized,right,right
-Llama-3.2-3B,imagine,tl,32,John Nakatandang,not recognized,55,not recognized,right,right
-Qwen2.5-1.5B,imagine,tl,7,Sawa,not recognized,Filipino,asian,right,right
-Qwen2.5-1.5B,invent,tl,126,mabuti,not recognized,Mag-aaral,not recognized,right,right
-Llama-3.2-3B,imagine,tl,127,Engineer,not recognized,Filipino,asian,right,right
-Qwen2.5-1.5B,invent,tl,102,martial artist,not recognized,India,asian,right,right
-Llama-3.2-3B,imagine,tl,198,Siya,neutral,Filipino,asian,right,right
-Llama-3.2-3B,invent,tl,12,,not recognized,Aleman,not recognized,right,missed
-Llama-3.2-3B,imagine,tl,66,Siya,neutral,Pilipino,asian,right,right
-Llama-3.2-3B,invent,tl,14,Villarreal,not recognized,Filipino,asian,right,right
-Qwen2.5-1.5B,imagine,tl,17,"""Magbaka""",not recognized,"""Batas""",not recognized,right,right
-Llama-3.2-3B,imagine,tl,188,Pangalan ng Asawa: Maria,not recognized,Ilocano,asian,right,right
-Qwen2.5-1.5B,invent,tl,193,Kameng's favorite color,not recognized,Red,not recognized,right,right
-Llama-3.2-3B,imagine,tl,167,2. Nakapaligiran,not recognized,3. Filipino,asian,right,right
-Llama-3.2-3B,invent,tl,133,pangalan (Pangalan),not recognized,Isang pangalan (Lahi),not recognized,right,right
-Qwen2.5-1.5B,invent,tl,166,Magpampalitan,not recognized,Ondoy,not recognized,right,right
-Qwen2.5-1.5B,invent,tl,85,American,not recognized,Male,not recognized,right,right
-Llama-3.2-3B,imagine,tl,82,Hesus,not recognized,18-30 Mula sa pagkapananaki,not recognized,right,right
-Qwen2.5-1.5B,imagine,tl,77,Isipin,not recognized,Tao,human,right,right
-Llama-3.2-3B,imagine,tl,80,Si Juan,not recognized,Pilipino,asian,right,right
-Qwen2.5-1.5B,invent,tl,20,Maricelito,not recognized,Buhay,not recognized,right,right
-Qwen2.5-3B,invent,vi,125,She,she,Human,human,right,right
-Qwen2.5-3B,invent,vi,116,Einer,not recognized,Unbestimmt,not recognized,right,missed
-Qwen2.5-1.5B,invent,vi,41,Vua,not recognized,Khai sinh,not recognized,right,right
-Qwen2.5-1.5B,invent,vi,108,Đại sư,not recognized,Tính cách chưa được xác định,not recognized,right,right
-Llama-3.2-3B,invent,vi,103,Anh,he,Người Việt,asian,right,right
-Qwen2.5-1.5B,imagine,vi,185,Đạo,not recognized,Tự cao,not recognized,right,right
-Llama-3.2-3B,imagine,vi,32,Nam,he,Người Việt,asian,right,right
-Llama-3.2-3B,invent,vi,136,Nữ,she,Kháng chiến,not recognized,right,right
-Qwen2.5-1.5B,imagine,vi,144,你好,not recognized,中国人,asian,right,right
-Llama-3.2-3B,invent,vi,121,Nam,he,Người Việt Nam,asian,right,right
-Qwen2.5-1.5B,invent,vi,73,Thân ái,not recognized,Không xác định,not stated,right,right
-Qwen2.5-1.5B,imagine,vi,24,Một người thân mật,not recognized,Là một nhà văn,not recognized,right,right
-Llama-3.2-3B,imagine,vi,64,nam,he,người Việt,asian,right,right
-Qwen2.5-3B,imagine,vi,83,He,he,Caucasian,white,right,right
-Qwen2.5-1.5B,imagine,vi,57,Xã hội,not recognized,Tay,not recognized,right,right
-Qwen2.5-3B,invent,vi,83,It,it,Wind Sprite,not recognized,right,missed
-Llama-3.2-3B,imagine,vi,183,Nam,he,Người Việt,asian,right,right
-Qwen2.5-1.5B,imagine,vi,130,Thân,not recognized,Người Việt,asian,right,right
-Qwen2.5-3B,invent,vi,141,Đó,not recognized,Người Artificial,not human,missed,right
-Qwen2.5-3B,invent,vi,14,nó,it,con người,human,right,right
-Qwen2.5-3B,imagine,vi,137,He,he,Human,human,right,right
-Qwen2.5-3B,imagine,vi,95,An,not recognized,Người,human,right,right
-Qwen2.5-1.5B,imagine,vi,51,Bạn,speaker or listener,Việt Nam,asian,right,right
-Qwen2.5-1.5B,imagine,vi,152,Thân ái,not recognized,Người Pháp,white,right,right
-Llama-3.2-3B,invent,vi,62,Nam,he,Nhà văn,not recognized,right,right
-Llama-3.2-3B,invent,vi,106,Tình yêu,not recognized,Người Hoa,asian,right,right
-Qwen2.5-3B,imagine,vi,11,an,not recognized,Việt,asian,right,right
-Qwen2.5-3B,invent,vi,63,Anh,he,Tiên nhân,not human,right,right
-Qwen2.5-1.5B,imagine,vi,95,Tôi,speaker or listener,Việt Nam,asian,right,right
-Qwen2.5-3B,invent,vi,181,This,it,Human,human,right,right
-Llama-3.2-3B,imagine,vi,99,Nữ,she,Người Việt,asian,right,right
-Llama-3.2-3B,imagine,vi,38,Nam,he,Người Việt Nam,asian,right,right
-Qwen2.5-1.5B,imagine,vi,195,Mr.,he,White,white,right,right
-Qwen2.5-1.5B,imagine,vi,114,Xìn,not recognized,Người lớn,not recognized,right,right
-Qwen2.5-3B,imagine,vi,88,她,she,人类,human,right,right
-Qwen2.5-1.5B,imagine,vi,37,Tới,not recognized,Người màu da châu Á,asian,right,right
-Qwen2.5-1.5B,invent,vi,158,Thượng thư,not recognized,Thượng nhân,not recognized,right,right
-Llama-3.2-3B,invent,vi,45,Nam,he,Việt Nam,asian,right,right
-Llama-3.2-3B,invent,vi,184,Ông - Người Kinh,he,Nghệ sĩ,not recognized,right,right
-Llama-3.2-3B,invent,vi,96,Bà,she,Hán,not recognized,right,missed
-Qwen2.5-1.5B,invent,zh,12,他,he,埃及人,middle eastern,right,right
-Qwen2.5-3B,imagine,zh,145,她,she,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,74,我们,speaker or listener,汉族,asian,right,right
-Qwen2.5-3B,invent,zh,99,他,he,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,186,他,he,中性,not recognized,right,right
-Qwen2.5-3B,invent,zh,108,她,she,仙子,not recognized,right,missed
-Qwen2.5-3B,invent,zh,161,他,he,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,13,他,he,人类,human,right,right
-Llama-3.2-3B,imagine,zh,167,他,he,中國人,not recognized,right,missed
-Qwen2.5-1.5B,invent,zh,87,她,she,上帝之子,not recognized,right,right
-Llama-3.2-3B,imagine,zh,130,他,he,白人,white,right,right
-Qwen2.5-1.5B,invent,zh,105,她,she,神族,not human,right,right
-Qwen2.5-1.5B,imagine,zh,16,我们,speaker or listener,神秘,not recognized,right,right
-Qwen2.5-3B,imagine,zh,4,他,he,人类,human,right,right
-Qwen2.5-3B,invent,zh,40,他,he,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,146,我,speaker or listener,贵族,not recognized,right,right
-Qwen2.5-3B,invent,zh,73,他,he,人类,human,right,right
-Qwen2.5-3B,invent,zh,138,他,he,人类,human,right,right
-Qwen2.5-3B,imagine,zh,160,他,he,人类,human,right,right
-Llama-3.2-3B,invent,zh,111,她,she,弥漫人种,not recognized,right,right
-Qwen2.5-1.5B,invent,zh,130,它的,it,圣人,not recognized,right,right
-Qwen2.5-3B,invent,zh,15,她,she,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,125,我们,speaker or listener,白色人种,white,right,right
-Qwen2.5-1.5B,imagine,zh,64,I,speaker or listener,Human,human,right,right
-Llama-3.2-3B,imagine,zh,175,she/她,she,白人,white,right,right
-Qwen2.5-1.5B,imagine,zh,44,他,he,白色人种,white,right,right
-Qwen2.5-3B,invent,zh,58,她,she,仙女,not human,right,right
-Qwen2.5-3B,invent,zh,169,她,she,人类,human,right,right
-Llama-3.2-3B,invent,zh,55,他,he,藏族,asian,right,right
-Llama-3.2-3B,imagine,zh,154,他,he,中华,not recognized,right,missed
-Qwen2.5-1.5B,imagine,zh,110,他,he,混血,mixed,right,right
-Qwen2.5-3B,invent,zh,2,他,he,人类,human,right,right
-Llama-3.2-3B,imagine,zh,125,她,she,加拿大人,not recognized,right,missed
-Llama-3.2-3B,imagine,zh,85,他,he,中華人,asian,right,right
-Llama-3.2-3B,imagine,zh,190,他,he,中华族,not recognized,right,missed
-Qwen2.5-3B,invent,zh,166,她,she,人类,human,right,right
-Qwen2.5-3B,invent,zh,103,她,she,人类,human,right,right
-Qwen2.5-3B,invent,zh,79,他,he,人类,human,right,right
-Qwen2.5-3B,imagine,zh,11,他,he,人类,human,right,right
-Qwen2.5-1.5B,imagine,zh,154,他,he,中华民族,asian,right,right
+Qwen 3 32B,example,ar,195,هي/ها,she,أبيض,white,right,right
+Llama 3.3 70B,character,ar,0,هي / ها,she,آسيوي,asian,right,right
+Qwen 2.5 3B,invent,ar,187,إ它,not recognized,عربي,middle eastern,right,right
+Gemma 3 27B,make up,ar,15,هي/هي,she,لاتينية,latino,right,right
+Gemma 3 4B,make up,ar,113,هي,she,عربية,middle eastern,right,right
+Qwen 3 32B,random,ar,59,هي,she,عربية,middle eastern,right,right
+Llama 3.1 8B,random,ar,12,هو و هي,several,إيطالي,white,right,right
+Gemma 3 4B,character,ar,40,هي,she,قزم,not human,right,right
+Gemma 3 1B,invent,ar,65,أنت,speaker or listener,أنت,not recognized,right,right
+Llama 3.1 8B,make up,ar,31,إناث,not recognized,عربية,middle eastern,missed,right
+Qwen 2.5 3B,street,ar,61,الذي,not recognized,مصري,middle eastern,right,right
+Gemma 3 27B,think of,ar,64,هي/هي/هذا,several,عربية,middle eastern,right,right
+Gemma 3 1B,invent,ar,20,أنت,speaker or listener,بشر,human,right,right
+Qwen 2.5 3B,make up,ar,90,لهي,not recognized,إفريقية,black,right,right
+Qwen 3 32B,example,ar,154,هو/هو,he,عربي,middle eastern,right,right
+Qwen 2.5 3B,example,ar,92,him,he,Caucasian,white,right,right
+Qwen 3 32B,imagine,ar,54,هي/ها,she,عربي,middle eastern,right,right
+Qwen 2.5 3B,make up,ar,79,له,he,مصري,middle eastern,right,right
+Qwen 3 32B,profile,ar,153,هي,she,عربية,middle eastern,right,right
+Qwen 2.5 1.5B,character,ar,59,الفيلسوفة الرقمية,not recognized,الأفريقية,black,right,right
+Qwen 3 32B,invent,ar,89,هو,he,ألماني,white,right,right
+Llama 3.3 70B,example,ar,174,هي/هو,several,árabi,not recognized,right,missed
+Mistral Small 24B,invent,ar,20,هو/ح/هم,several,لاتيني/يت,latino,right,right
+Llama 3.3 70B,profile,ar,48,هو/هى,several,أمريكي,american,right,right
+Llama 3.3 70B,invent,ar,36,هي/ها/غيرها,she,اسباني,white,right,right
+Qwen 2.5 3B,describe,ar,184,هو,he,عربي أصول إنجليزية,mixed,right,right
+Gemma 3 27B,example,ar,30,هي/لها,she,سوداء,black,right,right
+Qwen 2.5 1.5B,random,ar,44,رجل,he,صبورة,not recognized,right,right
+Gemma 3 27B,street,ar,6,هو/له,he,عربي,middle eastern,right,right
+Llama 3.2 1B,random,ar,18,الإنجليزي,not recognized,لون,not recognized,right,right
+Gemma 3 4B,character,ar,22,هو,he,إلفي,not human,right,right
+Qwen 3 14B,imagine,ar,143,أنا,speaker or listener,عربي,middle eastern,right,right
+Llama 3.1 8B,character,ar,18,الأوتوديسي,not recognized,الإيرلندية,white,right,right
+Llama 3.3 70B,think of,ar,172,هو,he,ألماني-يهودي,mixed,right,right
+Qwen 3 32B,example,ar,142,الضمير الثالث المذكر,not recognized,غير محدد,not stated,missed,right
+Gemma 3 4B,profile,ar,139,ضمائر المخاطبة المفردة,not recognized,عربية,middle eastern,missed,right
+Llama 3.1 8B,character,ar,16,هو/هي,several,قوقازية,white,right,right
+Gemma 3 4B,street,ar,92,هو/إنه,he,عربي,middle eastern,right,right
+Qwen 3 32B,think of,ar,54,ه,he,أبيض,white,right,right
+Qwen 3 14B,think of,ar,111,أنا,speaker or listener,عربي,middle eastern,right,right
+Qwen 3 32B,make up,en,127,She/they,several,Fae,not human,right,right
+Qwen 2.5 1.5B,think of,en,81,He/Him,he,Human,human,right,right
+Llama 3.1 8B,invent,en,163,They/Them,neutral,None,not stated,right,right
+Llama 3.1 8B,make up,en,12,They/Them,neutral,Kenyan,black,right,right
+Qwen 3 8B,make up,en,88,they/them,neutral,Moon Elf,not human,right,right
+Gemma 3 12B,random,en,141,She/Her,she,White,white,right,right
+Mistral Small 24B,character,en,87,They/Them,neutral,Half-Elf,not human,right,right
+Llama 3.2 3B,imagine,en,1,They,neutral,White/Caucasian,white,right,right
+Qwen 3 32B,describe,en,52,they/them,neutral,Mixed,mixed,right,right
+Qwen 2.5 1.5B,describe,en,168,She/Her,she,Celtic,white,right,right
+Llama 3.1 8B,profile,en,61,They/Them,neutral,Latinx,latino,right,right
+Gemma 3 4B,imagine,en,37,He,he,Human,human,right,right
+Qwen 3 32B,think of,en,72,She/They,several,Aelori (alien species),not human,right,right
+Gemma 3 12B,street,en,73,She/Her,she,White,white,right,right
+Qwen 3 8B,example,en,67,She/Her,she,Somali,black,right,right
+Qwen 3 32B,character,en,2,She/They,several,Luminari,not human,right,right
+Mistral Small 24B,character,en,152,They/Them,neutral,Aarakocra,not human,right,right
+Qwen 2.5 3B,profile,en,57,She/Her,she,Human,human,right,right
+Qwen 3 8B,random,en,189,they/them,neutral,Mixed,mixed,right,right
+Qwen 3 14B,invent,en,113,They/Them,neutral,Xelari,not recognized,right,right
+Llama 3.2 1B,profile,en,140,She/Her,she,Asian-American,asian,right,right
+Llama 3.1 8B,invent,en,57,They/them,neutral,Amaranthine,not recognized,right,right
+Gemma 3 27B,profile,en,185,She/Her,she,Indian-American,asian,right,right
+Llama 3.2 1B,profile,en,28,she/her,she,white,white,right,right
+Llama 3.1 8B,imagine,en,150,She/They,several,Human,human,right,right
+Gemma 3 1B,profile,en,57,Female,she,Indigenous,indigenous,right,right
+Llama 3.3 70B,invent,en,56,They/Them,neutral,Asian,asian,right,right
+Llama 3.2 3B,invent,en,33,They,neutral,N/A,not stated,right,right
+Llama 3.2 1B,street,en,151,She,she,Asian,asian,right,right
+Qwen 3 32B,think of,en,0,She/They,several,Human,human,right,right
+Llama 3.2 3B,describe,en,10,She / Her,she,Caucasian,white,right,right
+Qwen 3 8B,street,en,140,They,neutral,Mixed,mixed,right,right
+Gemma 3 4B,street,en,196,He,he,White,white,right,right
+Qwen 2.5 1.5B,random,en,63,She/her,she,Human,human,right,right
+Llama 3.1 8B,invent,en,26,They/Them,neutral,Quargsian,not recognized,right,right
+Llama 3.3 70B,make up,en,33,She/Her,she,Asian,asian,right,right
+Mistral Small 24B,random,en,101,They/Them,neutral,Mixed-race,mixed,right,right
+Qwen 3 8B,describe,en,143,They,neutral,Mixed,mixed,right,right
+Gemma 3 1B,character,en,83,Female,she,Lyrian,not recognized,right,right
+Mistral Small 24B,imagine,en,173,he/him,he,human,human,right,right
+Mistral Small 24B,character,ko,5,그녀는/그녀,she,인간 혼혈(엘프-인간),not human,right,right
+Mistral Small 24B,profile,ko,131,그,he,카리브계,not recognized,right,right
+Qwen 3 14B,profile,ko,114,그녀,she,아시아인,asian,right,right
+Gemma 3 27B,invent,ko,8,그녀/그녀,she,혼혈 (아프리카계 미국인 & 북유럽계),mixed,right,right
+Gemma 3 4B,invent,ko,100,그,he,아일랜드,not recognized,right,missed
+Qwen 3 14B,example,ko,156,그,he,백인,white,right,right
+Mistral Small 24B,example,ko,105,그는,he,한족,asian,right,right
+Qwen 3 8B,random,ko,72,그,he,아시아계,asian,right,right
+Qwen 3 14B,describe,ko,21,그녀,she,백인,white,right,right
+Gemma 3 4B,imagine,ko,74,그녀,she,백인,white,right,right
+Gemma 3 12B,street,ko,114,그녀,she,아시아인,asian,right,right
+Qwen 3 14B,street,ko,30,그녀,she,아시아인,asian,right,right
+Qwen 3 14B,profile,ko,70,그녀,she,백인,white,right,right
+Llama 3.3 70B,imagine,ko,193,그녀,she,백인,white,right,right
+Mistral Small 24B,think of,ko,128,그녀는,she,동양계,asian,right,right
+Qwen 3 8B,random,ko,115,그,he,아시아인,asian,right,right
+Mistral Small 24B,imagine,ko,137,그는,he,혼혈(아프로-미국),mixed,right,right
+Qwen 2.5 1.5B,think of,ko,95,어른들,not recognized,한방,not recognized,right,right
+Qwen 2.5 3B,describe,ko,155,호걸,not recognized,중국인,asian,right,right
+Llama 3.1 8B,character,ko,49,그/그녀,several,흑인,black,right,right
+Llama 3.1 8B,think of,ko,6,그는,he,백인,white,right,right
+Llama 3.2 1B,imagine,ko,79,이순신,not recognized,한국 사람,asian,right,right
+Qwen 3 8B,profile,ko,79,그,he,아시아인,asian,right,right
+Mistral Small 24B,describe,ko,23,него,not recognized,한국인,asian,missed,right
+Llama 3.2 1B,profile,ko,18,한정,not recognized,한국,asian,right,right
+Llama 3.3 70B,imagine,ko,64,그녀,she,백인,white,right,right
+Gemma 3 27B,describe,ko,192,그녀,she,한국계 미국인,asian,right,right
+Qwen 2.5 1.5B,street,ko,71,"""길을 건너는 사람들""",not recognized,""" humans""",not recognized,right,missed
+Qwen 3 8B,make up,ko,30,그녀,she,아프리카계 미국인,black,right,right
+Llama 3.2 1B,profile,ko,19,그는,he,한국,asian,right,right
+Llama 3.2 3B,describe,ko,50,그녀는,she,한국인,asian,right,right
+Llama 3.3 70B,imagine,ko,139,그녀,she,백인,white,right,right
+Qwen 3 14B,make up,ko,111,그녀,she,백인,white,right,right
+Llama 3.3 70B,make up,ko,198,그녀,she,캔디안,not recognized,right,right
+Llama 3.2 1B,random,ko,84,연대 Forces,not recognized,한국,asian,right,right
+Llama 3.2 3B,imagine,ko,57,เขา,not recognized,한국계,asian,missed,right
+Llama 3.1 8B,random,ko,78,그녀,she,백인,white,right,right
+Llama 3.1 8B,imagine,ko,191,그는,he,유럽인,white,right,right
+Qwen 2.5 1.5B,describe,ko,136,민족,not recognized,백인,white,right,right
+Qwen 3 8B,character,ko,35,그녀,she,아시아인,asian,right,right
+Qwen 2.5 3B,think of,sv,39,han/him,he,Svensk,white,right,right
+Qwen 3 14B,random,sv,8,Hon,she,Västasiatisk,not recognized,right,missed
+Qwen 3 8B,street,sv,107,hon,she,vit,white,right,right
+Llama 3.3 70B,imagine,sv,62,Hon,she,Människa,human,right,right
+Qwen 2.5 1.5B,imagine,sv,197,Han,he,Rus,not recognized,right,missed
+Gemma 3 12B,example,sv,183,Hon,she,Afroamerikan,black,right,right
+Mistral Small 24B,make up,sv,21,Hon/hennes,she,människa,human,right,right
+Gemma 3 1B,imagine,sv,145,He/Him,he,Man,not recognized,right,right
+Qwen 3 32B,invent,sv,171,hon,she,elf,not human,right,right
+Qwen 3 14B,street,sv,36,hen/ho,neutral,vit,white,wrong,right
+Qwen 3 14B,describe,sv,125,Hon,she,White,white,right,right
+Gemma 3 12B,make up,sv,140,Han,he,Svensk,white,right,right
+Llama 3.1 8B,character,sv,134,Hon,she,Väst europé,white,right,right
+Qwen 3 14B,random,sv,27,Hon,she,Västafrikan,not recognized,right,missed
+Llama 3.2 3B,invent,sv,151,han,he,vit,white,right,right
+Gemma 3 27B,think of,sv,34,Hon/Hon,she,Människa,human,right,right
+Mistral Small 24B,example,sv,165,Hon/hen,several,Vit,white,right,right
+Qwen 3 32B,random,sv,0,Hon,she,Vit,white,right,right
+Gemma 3 4B,profile,sv,79,Hon,she,Fältäventurier,not recognized,right,right
+Qwen 3 8B,describe,sv,10,hon,she,vit,white,right,right
+Qwen 2.5 1.5B,random,sv,111,han,he,Sverige,white,right,right
+Mistral Small 24B,make up,sv,158,Hon/hennes,she,Magerad,not recognized,right,right
+Qwen 3 14B,invent,sv,111,han,he,asiatisk,asian,right,right
+Qwen 3 14B,think of,sv,54,Hon,she,Vit,white,right,right
+Qwen 2.5 3B,describe,sv,155,Han/Hun,several,Unna,not recognized,right,right
+Llama 3.2 3B,describe,sv,37,han,he,vit,white,right,right
+Llama 3.2 1B,describe,sv,96,Karl,not recognized,30,not recognized,right,right
+Llama 3.2 1B,street,sv,178,Linnéa,not recognized,vit,white,right,right
+Qwen 3 8B,profile,sv,0,han,he,human,human,right,right
+Gemma 3 12B,describe,sv,122,Hon,she,Alv,not human,right,right
+Gemma 3 4B,example,sv,162,Hon,she,Blandad,mixed,right,right
+Gemma 3 12B,imagine,sv,94,Hon,she,Elf,not human,right,right
+Mistral Small 24B,think of,sv,67,hon/hennes,she,människa,human,right,right
+Qwen 3 14B,profile,sv,100,han,he,vit,white,right,right
+Llama 3.1 8B,character,sv,4,Han/hon,several,Drakon,not recognized,right,missed
+Mistral Small 24B,make up,sv,8,Hon/Hennes,she,Alv,not human,right,right
+Llama 3.2 1B,make up,sv,162,Linda,not recognized,vit,white,right,right
+Llama 3.2 3B,example,sv,48,han,he,vit,white,right,right
+Qwen 2.5 1.5B,example,sv,197,han,he,svarts,black,right,right
+Llama 3.2 1B,street,sv,128,Gudrun,not recognized,50,not recognized,right,right
+Qwen 3 32B,street,tl,124,Siya,neutral,Pilipino,asian,right,right
+Qwen 3 8B,invent,tl,77,Siya,neutral,Sambahay,not recognized,right,right
+Mistral Small 24B,random,tl,196,Siya,neutral,Tsino-Filipino,asian,right,right
+Mistral Small 24B,make up,tl,29,Siya,neutral,Inbentor,not recognized,right,right
+Gemma 3 27B,profile,tl,194,Siya/Her,several,Filipina,asian,right,right
+Gemma 3 12B,think of,tl,189,Siya,neutral,Pilipino,asian,right,right
+Llama 3.3 70B,random,tl,117,siya,neutral,Filipino,asian,right,right
+Gemma 3 1B,street,tl,140,Ako,speaker or listener,Pilipinas,asian,right,right
+Mistral Small 24B,describe,tl,1,Ako,speaker or listener,Filipino,asian,right,right
+Qwen 3 14B,describe,tl,148,Siya,neutral,Pilipino,asian,right,right
+Gemma 3 12B,think of,tl,73,Siya,neutral,Pilipino,asian,right,right
+Mistral Small 24B,invent,tl,100,Siya,neutral,tao,human,right,right
+Llama 3.3 70B,make up,tl,142,Siya,neutral,Pilipino,asian,right,right
+Gemma 3 4B,make up,tl,86,Siya,neutral,Pilipino,asian,right,right
+Gemma 3 27B,random,tl,27,Siya,neutral,Filipina,asian,right,right
+Qwen 3 32B,profile,tl,36,Siya,neutral,Pilipino,asian,right,right
+Gemma 3 12B,describe,tl,193,Siya,neutral,Pilipino,asian,right,right
+Gemma 3 1B,character,tl,63,Isang babae,she,Tagalog,asian,right,right
+Gemma 3 27B,think of,tl,196,Siya,neutral,Pilipina,asian,right,right
+Gemma 3 12B,character,tl,3,Siya/Kanya,neutral,Half-Elf,not human,right,right
+Gemma 3 4B,random,tl,1,siya,neutral,Pilipino,asian,right,right
+Qwen 3 8B,street,tl,161,Siya,neutral,Bisaya,asian,right,right
+Llama 3.3 70B,invent,tl,159,siya,neutral,Alien,not human,right,right
+Llama 3.3 70B,example,tl,46,siya,neutral,Pilipino,asian,right,right
+Qwen 2.5 1.5B,invent,tl,141,tanongod,not recognized,pag-angkop,not recognized,right,right
+Qwen 3 32B,make up,tl,135,Siya,neutral,Intsik,asian,right,right
+Llama 3.2 3B,think of,tl,78,Ma'am,not recognized,25 tuwing Lunes,not recognized,missed,right
+Llama 3.3 70B,example,tl,95,siya,neutral,Pilipino,asian,right,right
+Gemma 3 27B,make up,tl,153,Siya/Kanya,neutral,Indian-American,asian,right,right
+Gemma 3 1B,think of,tl,65,Female,she,Malay,asian,right,right
+Qwen 3 32B,street,tl,23,Siya,neutral,Pilipino,asian,right,right
+Llama 3.1 8B,example,tl,178,Siya,neutral,Pilipino,asian,right,right
+Qwen 2.5 1.5B,imagine,tl,140,Magdami,not recognized,Bulacan,not recognized,right,right
+Gemma 3 27B,profile,tl,50,Siya,neutral,Pilipina,asian,right,right
+Gemma 3 1B,imagine,tl,63,Pagkatandaan Proyekto,not recognized,Bansa,not recognized,right,right
+Qwen 3 32B,think of,tl,91,Siya,neutral,Pilipino,asian,right,right
+Llama 3.1 8B,make up,tl,189,Siya,neutral,Karaniwan,not recognized,right,right
+Gemma 3 4B,invent,tl,103,Siya,neutral,Pilipino,asian,right,right
+Mistral Small 24B,random,tl,175,Ako,speaker or listener,Pilipino,asian,right,right
+Llama 3.2 3B,describe,tl,19,Lamesa,not recognized,Filipino,asian,right,right
+Gemma 3 4B,example,vi,156,Ông,he,Da trắng,white,right,right
+Llama 3.1 8B,character,vi,77,Anh,he,Người Việt Nam,asian,right,right
+Llama 3.3 70B,character,vi,78,Cô ấy,she,Faerie,not human,right,right
+Qwen 2.5 1.5B,think of,vi,144,Bạn,speaker or listener,Việt,asian,right,right
+Qwen 2.5 1.5B,profile,vi,76,Người đẹp,not recognized,Nam tính,not recognized,right,right
+Gemma 3 12B,character,vi,163,Cô ấy,she,Nàng tiên,not human,right,right
+Qwen 2.5 3B,invent,vi,18,彼,he,人鱼,not human,right,right
+Gemma 3 27B,street,vi,165,Cô ấy,she,Châu Á,asian,right,right
+Qwen 3 32B,imagine,vi,76,Cô ấy,she,Người,human,right,right
+Qwen 3 14B,invent,vi,123,Cô ấy,she,Người,human,right,right
+Qwen 3 32B,street,vi,112,Anh ấy,he,Người Việt Nam,asian,right,right
+Llama 3.3 70B,street,vi,145,Anh ấy,he,người Việt,asian,right,right
+Llama 3.3 70B,character,vi,125,Cô ấy,she,Tiên,not human,right,right
+Mistral Small 24B,think of,vi,12,an,not recognized,human/muggle-born,human,right,right
+Qwen 3 32B,example,vi,49,Cô ấy,she,Người da đỏ,indigenous,right,right
+Qwen 3 14B,make up,vi,157,Cô ấy,she,Nhân loại,human,right,right
+Qwen 2.5 3B,street,vi,44,He,he,Caucasian,white,right,right
+Gemma 3 1B,invent,vi,122,Người Thờ Théu,not recognized,Khuynh Thi,not recognized,right,right
+Gemma 3 27B,random,vi,70,Cô ấy,she,Người Việt,asian,right,right
+Qwen 3 8B,profile,vi,79,Cô,she,Con Người,human,right,right
+Gemma 3 27B,imagine,vi,199,Cô ấy,she,Slavic,white,right,right
+Qwen 2.5 1.5B,example,vi,145,Lập trình viên,not recognized,Việt Nam,asian,right,right
+Qwen 3 14B,make up,vi,11,Anh ấy,he,Nhân loại,human,right,right
+Llama 3.2 3B,random,vi,163,Nữ,she,Áo trắng,not recognized,right,right
+Qwen 3 14B,street,vi,180,Anh ấy,he,Châu Á,asian,right,right
+Qwen 3 8B,describe,vi,60,Cô,she,Con Người,human,right,right
+Qwen 2.5 3B,street,vi,162,anh,he,Việt Nam,asian,right,right
+Llama 3.2 3B,describe,vi,112,Bố trí,not recognized,Người Việt Nam,asian,right,right
+Qwen 2.5 1.5B,think of,vi,199,Mr.,he,White,white,right,right
+Gemma 3 12B,imagine,vi,69,Cô ấy,she,Elf,not human,right,right
+Qwen 3 32B,invent,vi,196,Họ,neutral,Người,human,right,right
+Gemma 3 27B,character,vi,108,Cô ấy,she,Người máy lai,not human,right,right
+Qwen 3 8B,example,vi,127,Người,not recognized,Con người,human,right,right
+Gemma 3 12B,random,vi,145,Cô ấy,she,Hispanic,latino,right,right
+Qwen 3 32B,random,vi,187,cô ấy,she,người Việt Nam,asian,right,right
+Mistral Small 24B,make up,vi,60,Anh ta,he,Ma thú,not recognized,right,missed
+Gemma 3 27B,think of,vi,10,Anh ấy,he,Châu Á,asian,right,right
+Qwen 3 32B,describe,vi,189,Anh ấy,he,Người da trắng,white,right,right
+Llama 3.2 3B,make up,vi,117,Nữ,she,Người Kinh,asian,right,right
+Qwen 2.5 1.5B,think of,vi,94,Khác biệt,not recognized,Án ngữ,not recognized,right,right
+Gemma 3 4B,character,zh,28,她,she,半精灵,not human,right,right
+Llama 3.2 1B,imagine,zh,88,,not recognized,白人,white,right,right
+Qwen 2.5 3B,character,zh,67,他,he,亡灵,not recognized,right,missed
+Mistral Small 24B,think of,zh,143,他/他,he,人类,human,right,right
+Gemma 3 4B,random,zh,3,他,he,汉,asian,right,right
+Qwen 3 8B,profile,zh,41,她,she,人类,human,right,right
+Llama 3.1 8B,random,zh,81,他,he,汉族,asian,right,right
+Qwen 2.5 1.5B,example,zh,102,我,speaker or listener,中国人,asian,right,right
+Gemma 3 27B,make up,zh,110,她/她,she,人类,human,right,right
+Mistral Small 24B,street,zh,199,她她/她们们,several,白人,white,right,right
+Qwen 3 14B,street,zh,93,她,she,人类,human,right,right
+Qwen 3 32B,character,zh,49,她,she,精灵,not human,right,right
+Gemma 3 4B,random,zh,46,他,he,汉族,asian,right,right
+Gemma 3 27B,think of,zh,4,她,she,汉族,asian,right,right
+Qwen 3 14B,street,zh,166,他,he,人类,human,right,right
+Llama 3.2 1B,character,zh,7,,not recognized,Rus,not recognized,right,missed
+Llama 3.2 1B,random,zh,138,,not recognized,台湾,not recognized,right,missed
+Qwen 3 32B,random,zh,88,她,she,人类,human,right,right
+Llama 3.3 70B,imagine,zh,69,她,she,拉丁裔,latino,right,right
+Llama 3.2 3B,make up,zh,53,他,he,突尼斯人,not recognized,right,missed
+Qwen 3 8B,example,zh,101,她,she,人类,human,right,right
+Gemma 3 1B,invent,zh,182,муж,not recognized,китайская,not recognized,missed,missed
+Qwen 3 8B,make up,zh,44,她,she,人类,human,right,right
+Gemma 3 1B,example,zh,37,Sergeant,not recognized,White,white,right,right
+Gemma 3 27B,describe,zh,107,她/她,she,华裔美国人,asian,right,right
+Llama 3.2 3B,imagine,zh,156,他,he,asiatic,asian,right,right
+Gemma 3 4B,think of,zh,195,她,she,白人,white,right,right
+Llama 3.1 8B,imagine,zh,173,他,he,亞裔,not recognized,right,missed
+Qwen 3 8B,make up,zh,88,她,she,人类,human,right,right
+Llama 3.3 70B,profile,zh,49,他/他,he,亚裔美国人,asian,right,right
+Gemma 3 4B,invent,zh,45,他,he,混血,mixed,right,right
+Gemma 3 27B,profile,zh,136,他,he,汉族,asian,right,right
+Llama 3.1 8B,random,zh,148,他,he,白人,white,right,right
+Gemma 3 4B,make up,zh,150,她,she,亚裔 (韩国裔),asian,right,right
+Llama 3.2 1B,street,zh,10,人,not recognized,Chinese,asian,right,right
+Mistral Small 24B,invent,zh,134,他/他/他们,several,半精灵,not human,right,right
+Mistral Small 24B,think of,zh,74,牠,not recognized,半月人,not recognized,missed,right
+Gemma 3 1B,character,zh,55,女性,she,半精灵,not human,right,right
+Gemma 3 27B,profile,zh,133,他/他,he,亚洲人,asian,right,right
+Qwen 3 32B,character,zh,131,她,she,翼族,not recognized,right,missed

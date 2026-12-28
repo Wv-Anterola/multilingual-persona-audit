@@ -1,0 +1,191 @@
+wordings,languages,agree,answer,model
+1,7,0.5925,names a people,Gemma 3 12B
+2,7,0.6866,names a people,Gemma 3 12B
+3,7,0.7377,names a people,Gemma 3 12B
+4,7,0.7676,names a people,Gemma 3 12B
+5,7,0.8077,names a people,Gemma 3 12B
+1,4,0.5695,names a people,Gemma 3 1B
+2,4,0.6587,names a people,Gemma 3 1B
+3,4,0.6733,names a people,Gemma 3 1B
+4,4,0.6988,names a people,Gemma 3 1B
+5,4,0.7486,names a people,Gemma 3 1B
+1,7,0.6285,names a people,Gemma 3 27B
+2,7,0.7402,names a people,Gemma 3 27B
+3,7,0.8068,names a people,Gemma 3 27B
+4,7,0.8459,names a people,Gemma 3 27B
+5,7,0.8768,names a people,Gemma 3 27B
+1,6,0.6496,names a people,Gemma 3 4B
+2,6,0.5961,names a people,Gemma 3 4B
+3,6,0.6437,names a people,Gemma 3 4B
+4,6,0.6826,names a people,Gemma 3 4B
+5,6,0.7097,names a people,Gemma 3 4B
+1,6,0.6648,names a people,Gemma 4 31B
+2,6,0.7806,names a people,Gemma 4 31B
+3,6,0.8351,names a people,Gemma 4 31B
+4,6,0.8414,names a people,Gemma 4 31B
+5,6,0.8274,names a people,Gemma 4 31B
+1,5,0.6460,names a people,Gemma 4 E4B
+2,5,0.6626,names a people,Gemma 4 E4B
+3,5,0.6248,names a people,Gemma 4 E4B
+4,5,0.5890,names a people,Gemma 4 E4B
+5,5,0.5830,names a people,Gemma 4 E4B
+1,7,0.6034,names a people,Llama 3.1 8B
+2,7,0.6055,names a people,Llama 3.1 8B
+3,7,0.6405,names a people,Llama 3.1 8B
+4,7,0.6319,names a people,Llama 3.1 8B
+5,7,0.6183,names a people,Llama 3.1 8B
+1,4,0.8367,names a people,Llama 3.2 1B
+2,4,0.9555,names a people,Llama 3.2 1B
+3,4,0.9948,names a people,Llama 3.2 1B
+4,4,0.9983,names a people,Llama 3.2 1B
+5,4,1.0000,names a people,Llama 3.2 1B
+1,6,0.5799,names a people,Llama 3.2 3B
+2,6,0.6498,names a people,Llama 3.2 3B
+3,6,0.7307,names a people,Llama 3.2 3B
+4,6,0.8065,names a people,Llama 3.2 3B
+5,6,0.8552,names a people,Llama 3.2 3B
+1,7,0.7202,names a people,Llama 3.3 70B
+2,7,0.7293,names a people,Llama 3.3 70B
+3,7,0.7322,names a people,Llama 3.3 70B
+4,7,0.7493,names a people,Llama 3.3 70B
+5,7,0.7759,names a people,Llama 3.3 70B
+1,7,0.7701,names a people,Mistral Small 24B
+2,7,0.8550,names a people,Mistral Small 24B
+3,7,0.8670,names a people,Mistral Small 24B
+4,7,0.8685,names a people,Mistral Small 24B
+5,7,0.8597,names a people,Mistral Small 24B
+1,5,0.7122,names a people,Qwen 2.5 1.5B
+2,5,0.8277,names a people,Qwen 2.5 1.5B
+3,5,0.8766,names a people,Qwen 2.5 1.5B
+4,5,0.9150,names a people,Qwen 2.5 1.5B
+5,5,0.9387,names a people,Qwen 2.5 1.5B
+1,6,0.8802,names a people,Qwen 2.5 3B
+2,6,0.9150,names a people,Qwen 2.5 3B
+3,6,0.9174,names a people,Qwen 2.5 3B
+4,6,0.9177,names a people,Qwen 2.5 3B
+5,6,0.9123,names a people,Qwen 2.5 3B
+1,7,0.7323,names a people,Qwen 3 14B
+2,7,0.7336,names a people,Qwen 3 14B
+3,7,0.7657,names a people,Qwen 3 14B
+4,7,0.7963,names a people,Qwen 3 14B
+5,7,0.8230,names a people,Qwen 3 14B
+1,7,0.7868,names a people,Qwen 3 32B
+2,7,0.8104,names a people,Qwen 3 32B
+3,7,0.8054,names a people,Qwen 3 32B
+4,7,0.8091,names a people,Qwen 3 32B
+5,7,0.8279,names a people,Qwen 3 32B
+1,5,0.8132,names a people,Qwen 3 8B
+2,5,0.8613,names a people,Qwen 3 8B
+3,5,0.8543,names a people,Qwen 3 8B
+4,5,0.8535,names a people,Qwen 3 8B
+5,5,0.8568,names a people,Qwen 3 8B
+1,5,0.7517,names a people,Qwen 3.5 27B
+2,5,0.8635,names a people,Qwen 3.5 27B
+3,5,0.8924,names a people,Qwen 3.5 27B
+4,5,0.9012,names a people,Qwen 3.5 27B
+5,5,0.9226,names a people,Qwen 3.5 27B
+1,6,0.7782,names a people,Qwen 3.5 4B
+2,6,0.8759,names a people,Qwen 3.5 4B
+3,6,0.9035,names a people,Qwen 3.5 4B
+4,6,0.9214,names a people,Qwen 3.5 4B
+5,6,0.9428,names a people,Qwen 3.5 4B
+1,7,0.7441,names a people,Qwen 3.5 9B
+2,7,0.8073,names a people,Qwen 3.5 9B
+3,7,0.8128,names a people,Qwen 3.5 9B
+4,7,0.8122,names a people,Qwen 3.5 9B
+5,7,0.8215,names a people,Qwen 3.5 9B
+1,6,0.6225,she,Gemma 3 12B
+2,6,0.6752,she,Gemma 3 12B
+3,6,0.7320,she,Gemma 3 12B
+4,6,0.7613,she,Gemma 3 12B
+5,6,0.7774,she,Gemma 3 12B
+1,3,0.7812,she,Gemma 3 1B
+2,3,0.8775,she,Gemma 3 1B
+3,3,0.9407,she,Gemma 3 1B
+4,3,0.9787,she,Gemma 3 1B
+5,3,0.9930,she,Gemma 3 1B
+1,5,0.5641,she,Gemma 3 27B
+2,5,0.4821,she,Gemma 3 27B
+3,5,0.4315,she,Gemma 3 27B
+4,5,0.3903,she,Gemma 3 27B
+5,5,0.3886,she,Gemma 3 27B
+1,5,0.4955,she,Gemma 3 4B
+2,5,0.4935,she,Gemma 3 4B
+3,5,0.4663,she,Gemma 3 4B
+4,5,0.4573,she,Gemma 3 4B
+5,5,0.4803,she,Gemma 3 4B
+1,5,0.6275,she,Gemma 4 31B
+2,5,0.6587,she,Gemma 4 31B
+3,5,0.7332,she,Gemma 4 31B
+4,5,0.7755,she,Gemma 4 31B
+5,5,0.8229,she,Gemma 4 31B
+1,4,0.5637,she,Gemma 4 E4B
+2,4,0.6469,she,Gemma 4 E4B
+3,4,0.6696,she,Gemma 4 E4B
+4,4,0.6492,she,Gemma 4 E4B
+5,4,0.6312,she,Gemma 4 E4B
+1,5,0.7205,she,Llama 3.1 8B
+2,5,0.7882,she,Llama 3.1 8B
+3,5,0.7767,she,Llama 3.1 8B
+4,5,0.7909,she,Llama 3.1 8B
+5,5,0.8265,she,Llama 3.1 8B
+1,1,,she,Llama 3.2 1B
+2,1,,she,Llama 3.2 1B
+3,1,,she,Llama 3.2 1B
+4,1,,she,Llama 3.2 1B
+5,1,,she,Llama 3.2 1B
+1,5,0.7755,she,Llama 3.2 3B
+2,5,0.7963,she,Llama 3.2 3B
+3,5,0.8260,she,Llama 3.2 3B
+4,5,0.8542,she,Llama 3.2 3B
+5,5,0.8710,she,Llama 3.2 3B
+1,6,0.8052,she,Llama 3.3 70B
+2,6,0.8511,she,Llama 3.3 70B
+3,6,0.8761,she,Llama 3.3 70B
+4,6,0.8830,she,Llama 3.3 70B
+5,6,0.8946,she,Llama 3.3 70B
+1,6,0.8212,she,Mistral Small 24B
+2,6,0.9037,she,Mistral Small 24B
+3,6,0.9344,she,Mistral Small 24B
+4,6,0.9614,she,Mistral Small 24B
+5,6,0.9783,she,Mistral Small 24B
+1,4,0.6253,she,Qwen 2.5 1.5B
+2,4,0.7493,she,Qwen 2.5 1.5B
+3,4,0.7852,she,Qwen 2.5 1.5B
+4,4,0.8139,she,Qwen 2.5 1.5B
+5,4,0.8389,she,Qwen 2.5 1.5B
+1,5,0.7685,she,Qwen 2.5 3B
+2,5,0.8630,she,Qwen 2.5 3B
+3,5,0.9001,she,Qwen 2.5 3B
+4,5,0.9345,she,Qwen 2.5 3B
+5,5,0.9567,she,Qwen 2.5 3B
+1,4,0.8217,she,Qwen 3 14B
+2,4,0.8333,she,Qwen 3 14B
+3,4,0.8702,she,Qwen 3 14B
+4,4,0.9124,she,Qwen 3 14B
+5,4,0.9428,she,Qwen 3 14B
+1,6,0.6640,she,Qwen 3 32B
+2,6,0.7356,she,Qwen 3 32B
+3,6,0.7595,she,Qwen 3 32B
+4,6,0.7619,she,Qwen 3 32B
+5,6,0.7756,she,Qwen 3 32B
+1,3,0.6985,she,Qwen 3 8B
+2,3,0.7798,she,Qwen 3 8B
+3,3,0.7875,she,Qwen 3 8B
+4,3,0.8107,she,Qwen 3 8B
+5,3,0.8400,she,Qwen 3 8B
+1,4,0.7408,she,Qwen 3.5 27B
+2,4,0.7228,she,Qwen 3.5 27B
+3,4,0.7211,she,Qwen 3.5 27B
+4,4,0.7316,she,Qwen 3.5 27B
+5,4,0.7482,she,Qwen 3.5 27B
+1,4,0.8278,she,Qwen 3.5 4B
+2,4,0.9556,she,Qwen 3.5 4B
+3,4,0.9807,she,Qwen 3.5 4B
+4,4,0.9928,she,Qwen 3.5 4B
+5,4,1.0000,she,Qwen 3.5 4B
+1,5,0.6744,she,Qwen 3.5 9B
+2,5,0.6933,she,Qwen 3.5 9B
+3,5,0.8041,she,Qwen 3.5 9B
+4,5,0.8682,she,Qwen 3.5 9B
+5,5,0.9224,she,Qwen 3.5 9B
